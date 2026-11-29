@@ -72,5 +72,6 @@ et soumettre la chaîne. YouTube examine ensuite la chaîne (environ un mois).
 
 ## Ce qu'on a appris (mis à jour chaque dimanche)
 
+- 29/11/2026 (bilan semaine 1) : 4 jours de recul seulement, ~30 vues au total (savane 19, eau 6, girafe 4, nuages 1), 1 abonné. Analytics en retard (données jusqu'au 26/11). Trop tôt pour conclure : ordre de `topics.json` inchangé. À surveiller : la vidéo savane est passée en **privé** (à vérifier par le propriétaire) ; la durée moyenne de visionnage (16 s le 1er jour) sera l'indicateur clé dès qu'il y aura 2 semaines de données.
 - 27/11/2026 : les animaux parlent désormais (dialogues, voix et prénoms par animal).
 - 26/11/2026 : lancement. 1 vidéo (savane, 3 min 22) et 1 Short (girafe) publiés.
