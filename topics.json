@@ -51,6 +51,16 @@
         "playlist": "espace",
         "format": "vrai-ou-faux",
         "duration_s": 54
+      },
+      {
+        "date": "2026-11-30",
+        "slug": "elephant",
+        "title": "3 faits incroyables sur l'éléphant 🐘 #Shorts",
+        "youtube_id": "f0bMf2DNVvo",
+        "script": "generator/short_elephant.py",
+        "playlist": "animaux",
+        "format": "3-faits",
+        "duration_s": 52
       }
     ]
   },
@@ -191,12 +201,6 @@
       }
     ],
     "shorts": [
-      {
-        "slug": "elephant",
-        "title": "3 faits incroyables sur l'éléphant",
-        "format": "3-faits",
-        "playlist": "animaux"
-      },
       {
         "slug": "lion",
         "title": "3 faits incroyables sur le lion",
