@@ -20,6 +20,16 @@
         "playlist": "nature",
         "format": "aventure",
         "duration_s": 470
+      },
+      {
+        "date": "2026-11-30",
+        "slug": "systeme-solaire",
+        "title": "Les planètes pour enfants 🪐 Le système solaire, Soleil + QUIZ | MiniWonder",
+        "youtube_id": "QPXtKhXDVEY",
+        "script": "generator/ep03_systeme_solaire.py",
+        "playlist": "espace",
+        "format": "exploration",
+        "duration_s": 423
       }
     ],
     "shorts": [
@@ -46,12 +56,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "systeme-solaire",
-        "title": "Le système solaire : les planètes",
-        "playlist": "espace",
-        "format": "exploration"
-      },
       {
         "slug": "dinosaures",
         "title": "Les dinosaures",
@@ -365,6 +369,16 @@
     "goutte": "Plic la goutte d'eau",
     "nuage": "Cumulo le nuage",
     "poisson": "Bulle le poisson",
-    "plante": "Pousse la plante"
+    "plante": "Pousse la plante",
+    "soleil": "Sol le Soleil (voix grave)",
+    "mercure": "Mirko, la planète Mercure (voix très aiguë)",
+    "venus": "Vénia, la planète Vénus (voix douce)",
+    "terre": "Terra, la planète Terre (voix moyenne)",
+    "lune": "Lunette la Lune (voix aiguë)",
+    "mars": "Marcel, la planète Mars (voix (1.0, 0.95))",
+    "jupiter": "Jupi, la planète Jupiter (voix grave)",
+    "saturne": "Satine, la planète Saturne (voix douce)",
+    "uranus": "Ulysse, la planète Uranus (voix aiguë)",
+    "neptune": "Nep, la planète Neptune (voix (1.0, 1.15))"
   }
 }
