@@ -20,7 +20,8 @@ de qualité, sans être refusée pour « contenu générique ou répétitif ».
 
 ## Le plan
 
-### 1. Vidéos longues : 3 par semaine, 6 à 8 minutes
+### 1. Vidéos longues : 2 par jour (10 h 31 et 17 h 31, heure du Maroc), 6 à 8 minutes
+Depuis le 30/11/2026, demande du propriétaire : 2 vidéos longues par jour, tous les jours. Garder au moins 20 idées dans `topics.json` → `ideas.videos`.
 Plus de minutes par vue = plus d'heures. Cinq formats qui tournent (jamais deux fois le même d'affilée) :
 
 | Format | Déroulé | Pourquoi |
@@ -71,6 +72,8 @@ activer la validation en deux étapes du compte Google, créer ou relier un comp
 et soumettre la chaîne. YouTube examine ensuite la chaîne (environ un mois).
 
 ## Ce qu'on a appris (mis à jour chaque dimanche)
+
+- 30/11/2026 : nouveau rythme demandé par le propriétaire, 2 vidéos longues par jour (au lieu de 3 par semaine).
 
 - 29/11/2026 (bilan semaine 1) : 4 jours de recul seulement, ~30 vues au total (savane 19, eau 6, girafe 4, nuages 1), 1 abonné. Analytics en retard (données jusqu'au 26/11). Trop tôt pour conclure : ordre de `topics.json` inchangé. À surveiller : la vidéo savane est passée en **privé** (à vérifier par le propriétaire) ; la durée moyenne de visionnage (16 s le 1er jour) sera l'indicateur clé dès qu'il y aura 2 semaines de données.
 - 27/11/2026 : les animaux parlent désormais (dialogues, voix et prénoms par animal).
