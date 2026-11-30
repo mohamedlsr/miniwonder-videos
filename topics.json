@@ -30,6 +30,16 @@
         "playlist": "espace",
         "format": "exploration",
         "duration_s": 423
+      },
+      {
+        "date": "2026-11-30",
+        "slug": "dinosaures",
+        "title": "Les dinosaures pour enfants 🦕 Grand QUIZ T. rex, fossiles | MiniWonder",
+        "youtube_id": "uxKZy0dcTvI",
+        "script": "generator/ep04_dinosaures.py",
+        "playlist": "animaux",
+        "format": "grand-quiz",
+        "duration_s": 502
       }
     ],
     "shorts": [
@@ -66,12 +76,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "dinosaures",
-        "title": "Les dinosaures",
-        "playlist": "animaux",
-        "format": "grand-quiz"
-      },
       {
         "slug": "cinq-sens",
         "title": "Nos cinq sens",
@@ -383,6 +387,13 @@
     "jupiter": "Jupi, la planète Jupiter (voix grave)",
     "saturne": "Satine, la planète Saturne (voix douce)",
     "uranus": "Ulysse, la planète Uranus (voix aiguë)",
-    "neptune": "Nep, la planète Neptune (voix (1.0, 1.15))"
+    "neptune": "Nep, la planète Neptune (voix (1.0, 1.15))",
+    "tyrannosaure": "Titus le tyrannosaure (voix grave, gentil)",
+    "diplodocus": "Dina la diplodocus (voix douce)",
+    "triceratops": "Tricot le tricératops (voix moyenne)",
+    "stegosaure": "Stella la stégosaure (voix (1.04, 1.16))",
+    "pteranodon": "Ptéro le ptéranodon (voix aiguë)",
+    "bebe-dinosaure": "Coquille le bébé dinosaure dans son œuf (voix (0.95, 1.38))",
+    "poussin": "Piou le poussin (voix (0.92, 1.45))"
   }
 }

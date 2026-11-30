@@ -116,7 +116,8 @@ Le propriétaire veut que **les animaux parlent** dans toutes les vidéos et tou
 1. Mettre les fichiers en ligne temporairement :
    `bash /home/claude/miniwonder-videos/tools/stage_upload.sh upload-video <video.mp4> <miniature.jpg>`
    (`upload-short` pour un Short). Le script affiche les liens directs `raw.githubusercontent.com`.
-   La branche est écrasée à chaque fois : c'est voulu.
+   La branche est écrasée à chaque fois : c'est voulu. **Limite GitHub : 100 Mo par fichier** (au-delà, le push est refusé) :
+   si la vidéo dépasse ~95 Mo, la réencoder avant (`ffmpeg -i in.mp4 -c:v libx264 -crf 25 -preset medium -c:a copy -movflags +faststart out.mp4`).
 2. Zapier `execute_zapier_write_action`, `selected_api="YouTubeV4CLIAPI"`, `action="upload_video"`,
    `tool_name="youtube_upload_video"`, avec :
    - `title`, `description`, `video` (lien de la vidéo), `tags` (8 à 12),

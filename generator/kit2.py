@@ -349,7 +349,7 @@ def big_num(n):
     return letter_sprite(str(n), 170, "#ff6b81")
 
 
-def quiz2(num, question, options, good, lines):
+def quiz2(num, question, options, good, lines, total=3):
     letters = "ABC"
     narr = list(lines[:1]) + [5.6] + list(lines[1:])
 
@@ -364,7 +364,7 @@ def quiz2(num, question, options, good, lines):
         # rotating light rays
         F.put(_rays(), W / 2, H / 2 + 100, rot=(t * 12) % 360, alpha=0.35)
         k = back_out(prog(t, 0.35, 0.6), 2.2)
-        F.put(label(f"QUIZ  {num}/3", 66, "#ffd43b", "#3b1f9e"), W / 2, 90 - (1 - k) * 220,
+        F.put(label(f"QUIZ  {num}/{total}", 66, "#ffd43b", "#3b1f9e"), W / 2, 90 - (1 - k) * 220,
               rot=math.sin(t * 3) * 3)
         qc = text_card(question, 1400, 62, "#ffffff", "#2b2b52", "#ffd43b")
         kq = back_out(prog(t, 0.6, 0.6), 2.0)
