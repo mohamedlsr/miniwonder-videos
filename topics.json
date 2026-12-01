@@ -50,6 +50,16 @@
         "playlist": "corps",
         "format": "pourquoi",
         "duration_s": 400
+      },
+      {
+        "date": "2026-12-01",
+        "slug": "aimants",
+        "title": "Les aimants pour enfants 🧲 3 expériences faciles + QUIZ | MiniWonder",
+        "youtube_id": "-soWBc3WVCg",
+        "script": "generator/ep06_aimants.py",
+        "playlist": "sciences",
+        "format": "experience",
+        "duration_s": 476
       }
     ],
     "shorts": [
@@ -96,12 +106,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "aimants",
-        "title": "Les aimants, comment ça marche ?",
-        "playlist": "sciences",
-        "format": "experience"
-      },
       {
         "slug": "ocean",
         "title": "Les animaux de l'océan",
@@ -407,6 +411,10 @@
     "chouette": "Chouquette la chouette (voix douce)",
     "chien": "Truffe le chien (voix (1.02, 1.05))",
     "papillon": "Azur le papillon (voix très aiguë)",
-    "chat": "Moustache le chat (voix (1.0, 1.18))"
+    "chat": "Moustache le chat (voix (1.0, 1.18))",
+    "aimant": "Aimé l'aimant en fer à cheval (voix moyenne)",
+    "souris": "Bricole la souris scientifique (voix aiguë)",
+    "tortue-de-mer": "Nacre la tortue de mer (voix lente)",
+    "rouge-gorge": "Pipo le rouge-gorge (voix (0.95, 1.32))"
   }
 }
