@@ -81,6 +81,16 @@
         "playlist": "animaux",
         "format": "3-faits",
         "duration_s": 52
+      },
+      {
+        "date": "2026-12-01",
+        "slug": "soleil",
+        "title": "Quiz éclair : le Soleil ☀️ #Shorts",
+        "youtube_id": "Za1Pf5R8G_Y",
+        "script": "generator/short_soleil.py",
+        "playlist": "espace",
+        "format": "quiz-eclair",
+        "duration_s": 55
       }
     ]
   },
@@ -249,12 +259,6 @@
         "slug": "lune",
         "title": "3 faits sur la Lune",
         "format": "3-faits",
-        "playlist": "espace"
-      },
-      {
-        "slug": "soleil",
-        "title": "3 faits sur le Soleil",
-        "format": "quiz-eclair",
         "playlist": "espace"
       },
       {
