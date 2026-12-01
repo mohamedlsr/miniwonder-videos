@@ -40,6 +40,16 @@
         "playlist": "animaux",
         "format": "grand-quiz",
         "duration_s": 502
+      },
+      {
+        "date": "2026-12-01",
+        "slug": "cinq-sens",
+        "title": "Les 5 sens pour enfants 👃 Vue, ouïe, goût, toucher + QUIZ | MiniWonder",
+        "youtube_id": "m_9wq0OFMa8",
+        "script": "generator/ep05_cinq_sens.py",
+        "playlist": "corps",
+        "format": "pourquoi",
+        "duration_s": 400
       }
     ],
     "shorts": [
@@ -76,12 +86,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "cinq-sens",
-        "title": "Nos cinq sens",
-        "playlist": "corps",
-        "format": "pourquoi"
-      },
       {
         "slug": "aimants",
         "title": "Les aimants, comment ça marche ?",
@@ -394,6 +398,11 @@
     "stegosaure": "Stella la stégosaure (voix (1.04, 1.16))",
     "pteranodon": "Ptéro le ptéranodon (voix aiguë)",
     "bebe-dinosaure": "Coquille le bébé dinosaure dans son œuf (voix (0.95, 1.38))",
-    "poussin": "Piou le poussin (voix (0.92, 1.45))"
+    "poussin": "Piou le poussin (voix (0.92, 1.45))",
+    "aigle": "Plume l'aigle (voix (1.06, 0.95))",
+    "chouette": "Chouquette la chouette (voix douce)",
+    "chien": "Truffe le chien (voix (1.02, 1.05))",
+    "papillon": "Azur le papillon (voix très aiguë)",
+    "chat": "Moustache le chat (voix (1.0, 1.18))"
   }
 }
