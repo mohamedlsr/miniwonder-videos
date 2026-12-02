@@ -70,6 +70,16 @@
         "playlist": "animaux",
         "format": "exploration",
         "duration_s": 432
+      },
+      {
+        "date": "2026-12-02",
+        "slug": "lune",
+        "title": "La Lune pour enfants 🌙 Phases, cratères, marées + QUIZ | MiniWonder",
+        "youtube_id": "-WVpVRciNoU",
+        "script": "generator/ep08_lune.py",
+        "playlist": "espace",
+        "format": "pourquoi",
+        "duration_s": 412
       }
     ],
     "shorts": [
@@ -126,12 +136,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "lune",
-        "title": "La Lune et ses phases",
-        "playlist": "espace",
-        "format": "pourquoi"
-      },
       {
         "slug": "plante",
         "title": "Comment pousse une plante ?",
@@ -446,6 +450,8 @@
     "poulpe": "Octave le poulpe (voix moyenne, change de couleur)",
     "hippocampe": "Hippolyte l'hippocampe (voix très aiguë)",
     "etoile-de-mer": "Astrée l'étoile de mer, cousine de Mini (voix douce)",
-    "baleine-bleue": "Bleuette la baleine bleue (voix grave)"
+    "baleine-bleue": "Bleuette la baleine bleue (voix grave)",
+    "lapin": "Pompon le lapin (voix (0.93, 1.3), habite un terrier, peut porter un casque d'astronaute)",
+    "crabe": "Crabouille le crabe (voix (1.02, 1.08))"
   }
 }
