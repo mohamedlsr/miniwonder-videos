@@ -60,6 +60,16 @@
         "playlist": "sciences",
         "format": "experience",
         "duration_s": 476
+      },
+      {
+        "date": "2026-12-02",
+        "slug": "ocean",
+        "title": "Les animaux de l'océan pour enfants 🐳 Baleine, poulpe + QUIZ | MiniWonder",
+        "youtube_id": "Um1pFxkWnf4",
+        "script": "generator/ep07_ocean.py",
+        "playlist": "animaux",
+        "format": "exploration",
+        "duration_s": 432
       }
     ],
     "shorts": [
@@ -106,12 +116,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "ocean",
-        "title": "Les animaux de l'océan",
-        "playlist": "animaux",
-        "format": "exploration"
-      },
       {
         "slug": "lune",
         "title": "La Lune et ses phases",
@@ -220,6 +224,24 @@
         "title": "Les animaux du désert",
         "playlist": "animaux",
         "format": "exploration"
+      },
+      {
+        "slug": "etoiles",
+        "title": "Les étoiles et les constellations",
+        "playlist": "espace",
+        "format": "exploration"
+      },
+      {
+        "slug": "son",
+        "title": "Le son : comment on entend ?",
+        "playlist": "sciences",
+        "format": "experience"
+      },
+      {
+        "slug": "sommeil",
+        "title": "Pourquoi on dort ?",
+        "playlist": "corps",
+        "format": "pourquoi"
       }
     ],
     "shorts": [
@@ -388,7 +410,7 @@
     "elephant": "Ella l'éléphante (voix douce)",
     "goutte": "Plic la goutte d'eau",
     "nuage": "Cumulo le nuage",
-    "poisson": "Bulle le poisson",
+    "poisson": "Bulle le poisson (voix aiguë)",
     "plante": "Pousse la plante",
     "soleil": "Sol le Soleil (voix grave)",
     "mercure": "Mirko, la planète Mercure (voix très aiguë)",
@@ -415,6 +437,11 @@
     "aimant": "Aimé l'aimant en fer à cheval (voix moyenne)",
     "souris": "Bricole la souris scientifique (voix aiguë)",
     "tortue-de-mer": "Nacre la tortue de mer (voix lente)",
-    "rouge-gorge": "Pipo le rouge-gorge (voix (0.95, 1.32))"
+    "rouge-gorge": "Pipo le rouge-gorge (voix (0.95, 1.32))",
+    "dauphin": "Fifou le dauphin (voix (0.98, 1.2))",
+    "poulpe": "Octave le poulpe (voix moyenne, change de couleur)",
+    "hippocampe": "Hippolyte l'hippocampe (voix très aiguë)",
+    "etoile-de-mer": "Astrée l'étoile de mer, cousine de Mini (voix douce)",
+    "baleine-bleue": "Bleuette la baleine bleue (voix grave)"
   }
 }
