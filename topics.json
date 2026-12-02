@@ -111,6 +111,16 @@
         "playlist": "espace",
         "format": "quiz-eclair",
         "duration_s": 55
+      },
+      {
+        "date": "2026-12-02",
+        "slug": "pieuvre",
+        "title": "3 faits incroyables sur la pieuvre 🐙 #Shorts",
+        "youtube_id": "9fr7uuqlty0",
+        "script": "generator/short_pieuvre.py",
+        "playlist": "animaux",
+        "format": "3-faits",
+        "duration_s": 50
       }
     ]
   },
@@ -261,12 +271,6 @@
         "slug": "abeille",
         "title": "3 faits sur l'abeille",
         "format": "quiz-eclair",
-        "playlist": "animaux"
-      },
-      {
-        "slug": "pieuvre",
-        "title": "3 faits sur la pieuvre",
-        "format": "3-faits",
         "playlist": "animaux"
       },
       {
