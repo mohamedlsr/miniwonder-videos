@@ -90,6 +90,16 @@
         "playlist": "nature",
         "format": "experience",
         "duration_s": 459
+      },
+      {
+        "date": "2026-12-03",
+        "slug": "squelette",
+        "title": "Le squelette pour enfants 🦴 Os et muscles + QUIZ | MiniWonder",
+        "youtube_id": "V6siaINBLVo",
+        "script": "generator/ep10_squelette.py",
+        "playlist": "corps",
+        "format": "exploration",
+        "duration_s": 483
       }
     ],
     "shorts": [
@@ -156,12 +166,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "squelette",
-        "title": "Notre squelette et nos muscles",
-        "playlist": "corps",
-        "format": "exploration"
-      },
       {
         "slug": "banquise",
         "title": "Les animaux de la banquise et des pôles",
@@ -474,6 +478,10 @@
     "crabe": "Crabouille le crabe (voix (1.02, 1.08))",
     "ver-de-terre": "Gigi le ver de terre, yeux toujours fermés, chapeau feuille morte (voix (1.12, 1.02))",
     "abeille": "Zézette l'abeille (voix très aiguë)",
-    "tournesol": "Tourni le tournesol (voix moyenne)"
+    "tournesol": "Tourni le tournesol (voix moyenne)",
+    "os": "Osselet le petit os, os blanc avec bras et baskets rouges (voix (1.0, 1.15))",
+    "girafe": "Zaza la girafe (voix (1.04, 1.04), art.giraffe)",
+    "kangourou": "Hopla le kangourou (voix (0.98, 1.12))",
+    "coccinelle": "Coxi la coccinelle, carapace rouge à sept points (voix (0.9, 1.42))"
   }
 }
