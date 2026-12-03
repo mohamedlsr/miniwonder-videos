@@ -141,6 +141,16 @@
         "playlist": "animaux",
         "format": "3-faits",
         "duration_s": 50
+      },
+      {
+        "date": "2026-12-03",
+        "slug": "graine",
+        "title": "Quiz éclair : les graines 🌱 #Shorts",
+        "youtube_id": "hId7ogZcDPY",
+        "script": "generator/short_graine.py",
+        "playlist": "nature",
+        "format": "quiz-eclair",
+        "duration_s": 52
       }
     ]
   },
@@ -393,12 +403,6 @@
         "title": "3 faits sur le panda géant",
         "format": "3-faits",
         "playlist": "animaux"
-      },
-      {
-        "slug": "graine",
-        "title": "3 faits sur les graines",
-        "format": "quiz-eclair",
-        "playlist": "nature"
       }
     ]
   },
