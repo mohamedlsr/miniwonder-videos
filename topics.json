@@ -110,6 +110,16 @@
         "format": "aventure",
         "playlist": "animaux",
         "duration_s": 480
+      },
+      {
+        "date": "2026-12-04",
+        "slug": "volcans",
+        "title": "Les volcans pour enfants 🌋 Lave, îles, animaux + QUIZ | MiniWonder",
+        "youtube_id": "aexFXrWxKaI",
+        "script": "generator/ep12_volcans.py",
+        "format": "pourquoi",
+        "playlist": "nature",
+        "duration_s": 438
       }
     ],
     "shorts": [
@@ -186,12 +196,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "volcans",
-        "title": "Les volcans",
-        "playlist": "nature",
-        "format": "pourquoi"
-      },
       {
         "slug": "foret",
         "title": "Les animaux de la forêt",
@@ -502,6 +506,10 @@
     "renard-polaire": "Frimousse le renard polaire, blanc l'hiver, brun l'été (voix (1.0, 1.16))",
     "morse": "Bigoudi le morse, grosse moustache et défenses (voix (1.12, 0.9))",
     "manchot-empereur": "Pingo le manchot empereur, papa de Duvet (voix moyenne)",
-    "poussin-manchot": "Duvet le poussin de manchot empereur, gris et duveteux (voix très aiguë)"
+    "poussin-manchot": "Duvet le poussin de manchot empereur, gris et duveteux (voix très aiguë)",
+    "volcan": "Braise le petit volcan, cône brun, cratère orange, deux coulées de lave en mèches (voix (1.06, 0.92))",
+    "iguane-marin": "Galapa l'iguane marin des Galápagos, gris foncé à taches vertes, sel blanc sur la tête, éternue (voix (1.03, 1.06))",
+    "macaque": "Kiko le macaque du Japon, frimousse rouge, aime les bains chauds (voix (0.97, 1.2))",
+    "maleo": "Malou le maléo, plumes noires, ventre rose, casque noir (voix (1.0, 1.14))"
   }
 }
