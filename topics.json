@@ -171,6 +171,16 @@
         "playlist": "nature",
         "format": "quiz-eclair",
         "duration_s": 52
+      },
+      {
+        "date": "2026-12-04",
+        "slug": "manchot",
+        "title": "Devinette : qui suis-je ? Le manchot 🐧 #Shorts",
+        "youtube_id": "G1uy3ObeBns",
+        "script": "generator/short_manchot.py",
+        "playlist": "animaux",
+        "format": "devinette",
+        "duration_s": 52
       }
     ]
   },
@@ -320,12 +330,6 @@
         "slug": "dauphin",
         "title": "3 faits sur le dauphin",
         "format": "vrai-ou-faux",
-        "playlist": "animaux"
-      },
-      {
-        "slug": "manchot",
-        "title": "3 faits sur le manchot empereur",
-        "format": "devinette",
         "playlist": "animaux"
       },
       {
