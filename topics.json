@@ -130,6 +130,16 @@
         "format": "grand-quiz",
         "playlist": "animaux",
         "duration_s": 442
+      },
+      {
+        "date": "2026-12-05",
+        "slug": "dents",
+        "title": "Les dents pour enfants 🦷 Dents de lait, brossage + QUIZ | MiniWonder",
+        "youtube_id": "804SPssfk0g",
+        "script": "generator/ep14_dents.py",
+        "format": "pourquoi",
+        "playlist": "corps",
+        "duration_s": 422
       }
     ],
     "shorts": [
@@ -206,12 +216,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "dents",
-        "title": "Nos dents : comment en prendre soin",
-        "playlist": "corps",
-        "format": "pourquoi"
-      },
       {
         "slug": "arc-en-ciel",
         "title": "Comment se forme un arc-en-ciel ?",
@@ -311,6 +315,30 @@
       {
         "slug": "jungle",
         "title": "Les animaux de la forêt tropicale",
+        "playlist": "animaux",
+        "format": "pourquoi"
+      },
+      {
+        "slug": "digestion",
+        "title": "Le voyage de la nourriture dans le corps",
+        "playlist": "corps",
+        "format": "aventure"
+      },
+      {
+        "slug": "flotte-coule",
+        "title": "Qu'est-ce qui flotte et qu'est-ce qui coule ?",
+        "playlist": "sciences",
+        "format": "experience"
+      },
+      {
+        "slug": "fusees",
+        "title": "Les fusées et les astronautes",
+        "playlist": "espace",
+        "format": "grand-quiz"
+      },
+      {
+        "slug": "oiseaux",
+        "title": "Les oiseaux et leurs nids",
         "playlist": "animaux",
         "format": "pourquoi"
       }
@@ -522,6 +550,11 @@
     "renardeau": "Flamme le renardeau roux (voix (1.0, 1.16))",
     "marcassin": "Pyjama le marcassin rayé (voix (0.95, 1.3))",
     "blaireau": "Balthazar le blaireau, masque noir et blanc (voix (1.08, 0.95))",
-    "chauve-souris": "Zigzag la chauve-souris, ailes mauves (voix très aiguë)"
+    "chauve-souris": "Zigzag la chauve-souris, ailes mauves (voix très aiguë)",
+    "dent": "Croquette la dent de lait, nœud rose (voix (0.97, 1.24))",
+    "castor": "Copeau le castor, dents orange (voix (1.0, 1.1))",
+    "crocodile": "Gaston le crocodile, vert pomme, très souriant (voix (1.08, 0.9))",
+    "escargot": "Lento l'escargot, coquille violette et jaune (voix lent)",
+    "narval": "Nouki le narval, licorne des mers (voix (0.98, 1.16))"
   }
 }
