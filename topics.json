@@ -140,6 +140,16 @@
         "format": "pourquoi",
         "playlist": "corps",
         "duration_s": 422
+      },
+      {
+        "date": "2026-12-06",
+        "slug": "arc-en-ciel",
+        "title": "Comment se forme un arc-en-ciel ? 🌈 Expériences pour enfants + QUIZ | MiniWonder",
+        "youtube_id": "lq9sQFrnmQ0",
+        "script": "generator/ep15_arc_en_ciel.py",
+        "format": "experience",
+        "playlist": "sciences",
+        "duration_s": 480
       }
     ],
     "shorts": [
@@ -216,12 +226,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "arc-en-ciel",
-        "title": "Comment se forme un arc-en-ciel ?",
-        "playlist": "sciences",
-        "format": "experience"
-      },
       {
         "slug": "insectes",
         "title": "Le monde des insectes",
@@ -489,7 +493,7 @@
   "characters": {
     "lion": "Léo le lion (voix grave)",
     "elephant": "Ella l'éléphante (voix douce)",
-    "goutte": "Plic la goutte d'eau",
+    "goutte": "Plic la goutte d'eau (voix (0.97, 1.22), art.drop)",
     "nuage": "Cumulo le nuage",
     "poisson": "Bulle le poisson (voix aiguë)",
     "plante": "Pousse la plante, jeune haricot dans un pot en terre cuite, visage sur le pot (voix aiguë)",
@@ -555,6 +559,8 @@
     "castor": "Copeau le castor, dents orange (voix (1.0, 1.1))",
     "crocodile": "Gaston le crocodile, vert pomme, très souriant (voix (1.08, 0.9))",
     "escargot": "Lento l'escargot, coquille violette et jaune (voix lent)",
-    "narval": "Nouki le narval, licorne des mers (voix (0.98, 1.16))"
+    "narval": "Nouki le narval, licorne des mers (voix (0.98, 1.16))",
+    "paon": "Paolo le paon, bleu, roue verte à ocelles, aigrette (voix (1.05, 0.97))",
+    "cameleon": "Iris le caméléon, change de couleur (vert, turquoise, orange, brun), queue en spirale (voix douce)"
   }
 }
