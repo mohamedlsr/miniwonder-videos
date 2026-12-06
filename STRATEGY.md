@@ -73,6 +73,8 @@ et soumettre la chaîne. YouTube examine ensuite la chaîne (environ un mois).
 
 ## Ce qu'on a appris (mis à jour chaque dimanche)
 
+- 06/12/2026 (bilan semaine 2) : 3 abonnés, ~316 vues au total (compteurs publics ; Analytics consolidé seulement jusqu'au 03/12 : 84 vues, 52 min regardées depuis le lancement). Rythme tenu : 14 vidéos longues + 5 Shorts. Meilleures vues : savane 102, planètes 78, dinosaures 56, eau 44. **Meilleure rétention : `grand-quiz` (dinosaures 2 min 45, 33 %) et `pourquoi` (5 sens 2 min 18, 35 %)** ; `experience` (aimants 7 s) et `exploration` courte (savane 24 s) retiennent mal. Thèmes animaux et espace devant. Shorts : girafe (`3-faits`) 15 vues, nuages (`vrai-ou-faux`, 60 % regardé) et manchot (`devinette`) 9. Les vidéos publiées depuis le 02/12 ont 0 à 7 vues : peu d'impressions pour les nouvelles vidéos. → `ideas.videos` réordonné (grand-quiz/pourquoi et espace/animaux en tête, alternance stricte format + playlist conservée, `experience` gardé dans la rotation), 4 idées ajoutées (records des animaux, ciel bleu, reptiles préhistoriques, grand quiz du corps) ; Shorts Lune et tyrannosaure remontés. Échantillons encore très petits : à confirmer la semaine prochaine.
+
 - 30/11/2026 : nouveau rythme demandé par le propriétaire, 2 vidéos longues par jour (au lieu de 3 par semaine).
 
 - 29/11/2026 (bilan semaine 1) : 4 jours de recul seulement, ~30 vues au total (savane 19, eau 6, girafe 4, nuages 1), 1 abonné. Analytics en retard (données jusqu'au 26/11). Trop tôt pour conclure : ordre de `topics.json` inchangé. À surveiller : la vidéo savane est passée en **privé** (à vérifier par le propriétaire) ; la durée moyenne de visionnage (16 s le 1er jour) sera l'indicateur clé dès qu'il y aura 2 semaines de données.

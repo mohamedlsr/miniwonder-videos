@@ -237,22 +237,34 @@
   "ideas": {
     "videos": [
       {
+        "slug": "fusees",
+        "title": "Les fusées et les astronautes",
+        "playlist": "espace",
+        "format": "grand-quiz"
+      },
+      {
+        "slug": "animaux-nuit",
+        "title": "Les animaux de la nuit",
+        "playlist": "animaux",
+        "format": "pourquoi"
+      },
+      {
+        "slug": "son",
+        "title": "Le son : comment on entend ?",
+        "playlist": "sciences",
+        "format": "experience"
+      },
+      {
+        "slug": "metamorphose",
+        "title": "De la chenille au papillon",
+        "playlist": "animaux",
+        "format": "aventure"
+      },
+      {
         "slug": "meteo",
         "title": "La météo : pluie, vent, orage et neige",
         "playlist": "espace",
         "format": "exploration"
-      },
-      {
-        "slug": "recyclage",
-        "title": "Le recyclage : trier pour la planète",
-        "playlist": "nature",
-        "format": "aventure"
-      },
-      {
-        "slug": "coeur",
-        "title": "Le cœur et le sang",
-        "playlist": "corps",
-        "format": "pourquoi"
       },
       {
         "slug": "ferme",
@@ -261,14 +273,74 @@
         "format": "grand-quiz"
       },
       {
-        "slug": "saisons",
-        "title": "Les quatre saisons",
-        "playlist": "nature",
-        "format": "aventure"
+        "slug": "coeur",
+        "title": "Le cœur et le sang",
+        "playlist": "corps",
+        "format": "pourquoi"
       },
       {
         "slug": "abeilles",
         "title": "Les abeilles et le miel",
+        "playlist": "animaux",
+        "format": "exploration"
+      },
+      {
+        "slug": "glace-vapeur",
+        "title": "L'eau : glace, liquide et vapeur",
+        "playlist": "sciences",
+        "format": "experience"
+      },
+      {
+        "slug": "animaux-records",
+        "title": "Les records des animaux : le plus grand, le plus rapide, le plus fort",
+        "playlist": "animaux",
+        "format": "grand-quiz"
+      },
+      {
+        "slug": "recyclage",
+        "title": "Le recyclage : trier pour la planète",
+        "playlist": "nature",
+        "format": "aventure"
+      },
+      {
+        "slug": "oiseaux",
+        "title": "Les oiseaux et leurs nids",
+        "playlist": "animaux",
+        "format": "pourquoi"
+      },
+      {
+        "slug": "etoiles",
+        "title": "Les étoiles et les constellations",
+        "playlist": "espace",
+        "format": "exploration"
+      },
+      {
+        "slug": "reptiles-prehistoriques",
+        "title": "Les géants des mers et du ciel au temps des dinosaures",
+        "playlist": "animaux",
+        "format": "grand-quiz"
+      },
+      {
+        "slug": "digestion",
+        "title": "Le voyage de la nourriture dans le corps",
+        "playlist": "corps",
+        "format": "aventure"
+      },
+      {
+        "slug": "jungle",
+        "title": "Les animaux de la forêt tropicale",
+        "playlist": "animaux",
+        "format": "pourquoi"
+      },
+      {
+        "slug": "flotte-coule",
+        "title": "Qu'est-ce qui flotte et qu'est-ce qui coule ?",
+        "playlist": "sciences",
+        "format": "experience"
+      },
+      {
+        "slug": "desert",
+        "title": "Les animaux du désert",
         "playlist": "animaux",
         "format": "exploration"
       },
@@ -279,84 +351,60 @@
         "format": "grand-quiz"
       },
       {
-        "slug": "metamorphose",
-        "title": "De la chenille au papillon",
-        "playlist": "animaux",
-        "format": "aventure"
-      },
-      {
-        "slug": "desert",
-        "title": "Les animaux du désert",
-        "playlist": "animaux",
-        "format": "exploration"
-      },
-      {
-        "slug": "etoiles",
-        "title": "Les étoiles et les constellations",
-        "playlist": "espace",
-        "format": "exploration"
-      },
-      {
-        "slug": "son",
-        "title": "Le son : comment on entend ?",
-        "playlist": "sciences",
-        "format": "experience"
-      },
-      {
         "slug": "sommeil",
         "title": "Pourquoi on dort ?",
         "playlist": "corps",
         "format": "pourquoi"
       },
       {
-        "slug": "animaux-nuit",
-        "title": "Les animaux de la nuit",
-        "playlist": "animaux",
-        "format": "pourquoi"
-      },
-      {
-        "slug": "glace-vapeur",
-        "title": "L'eau : glace, liquide et vapeur",
-        "playlist": "sciences",
-        "format": "experience"
-      },
-      {
-        "slug": "jungle",
-        "title": "Les animaux de la forêt tropicale",
-        "playlist": "animaux",
-        "format": "pourquoi"
-      },
-      {
-        "slug": "digestion",
-        "title": "Le voyage de la nourriture dans le corps",
-        "playlist": "corps",
+        "slug": "saisons",
+        "title": "Les quatre saisons",
+        "playlist": "nature",
         "format": "aventure"
       },
       {
-        "slug": "flotte-coule",
-        "title": "Qu'est-ce qui flotte et qu'est-ce qui coule ?",
-        "playlist": "sciences",
-        "format": "experience"
-      },
-      {
-        "slug": "fusees",
-        "title": "Les fusées et les astronautes",
+        "slug": "ciel-bleu",
+        "title": "Pourquoi le ciel est bleu ? Les grandes questions du ciel",
         "playlist": "espace",
-        "format": "grand-quiz"
+        "format": "pourquoi"
       },
       {
-        "slug": "oiseaux",
-        "title": "Les oiseaux et leurs nids",
-        "playlist": "animaux",
-        "format": "pourquoi"
+        "slug": "quiz-corps",
+        "title": "Le grand quiz du corps humain",
+        "playlist": "corps",
+        "format": "grand-quiz"
       }
     ],
     "shorts": [
+      {
+        "slug": "lune",
+        "title": "3 faits sur la Lune",
+        "format": "3-faits",
+        "playlist": "espace"
+      },
+      {
+        "slug": "dinosaure",
+        "title": "3 faits sur le tyrannosaure",
+        "format": "vrai-ou-faux",
+        "playlist": "animaux"
+      },
+      {
+        "slug": "dents",
+        "title": "3 faits sur tes dents",
+        "format": "3-faits",
+        "playlist": "corps"
+      },
       {
         "slug": "lion",
         "title": "3 faits incroyables sur le lion",
         "format": "vrai-ou-faux",
         "playlist": "animaux"
+      },
+      {
+        "slug": "arc-en-ciel",
+        "title": "3 faits sur l'arc-en-ciel",
+        "format": "3-faits",
+        "playlist": "nature"
       },
       {
         "slug": "zebre",
@@ -365,9 +413,27 @@
         "playlist": "animaux"
       },
       {
-        "slug": "abeille",
-        "title": "3 faits sur l'abeille",
+        "slug": "volcan",
+        "title": "3 faits sur les volcans",
         "format": "quiz-eclair",
+        "playlist": "nature"
+      },
+      {
+        "slug": "escargot",
+        "title": "3 faits sur l'escargot",
+        "format": "3-faits",
+        "playlist": "animaux"
+      },
+      {
+        "slug": "coeur",
+        "title": "3 faits sur ton cœur",
+        "format": "devinette",
+        "playlist": "corps"
+      },
+      {
+        "slug": "hibou",
+        "title": "3 faits sur le hibou",
+        "format": "3-faits",
         "playlist": "animaux"
       },
       {
@@ -377,14 +443,8 @@
         "playlist": "animaux"
       },
       {
-        "slug": "lune",
-        "title": "3 faits sur la Lune",
-        "format": "3-faits",
-        "playlist": "espace"
-      },
-      {
-        "slug": "escargot",
-        "title": "3 faits sur l'escargot",
+        "slug": "fourmi",
+        "title": "3 faits sur la fourmi",
         "format": "3-faits",
         "playlist": "animaux"
       },
@@ -395,15 +455,15 @@
         "playlist": "animaux"
       },
       {
-        "slug": "tortue",
-        "title": "3 faits sur la tortue",
-        "format": "devinette",
+        "slug": "panda",
+        "title": "3 faits sur le panda géant",
+        "format": "3-faits",
         "playlist": "animaux"
       },
       {
-        "slug": "hibou",
-        "title": "3 faits sur le hibou",
-        "format": "3-faits",
+        "slug": "tortue",
+        "title": "3 faits sur la tortue",
+        "format": "devinette",
         "playlist": "animaux"
       },
       {
@@ -413,44 +473,8 @@
         "playlist": "animaux"
       },
       {
-        "slug": "fourmi",
-        "title": "3 faits sur la fourmi",
-        "format": "3-faits",
-        "playlist": "animaux"
-      },
-      {
         "slug": "kangourou",
         "title": "3 faits sur le kangourou",
-        "format": "vrai-ou-faux",
-        "playlist": "animaux"
-      },
-      {
-        "slug": "coeur",
-        "title": "3 faits sur ton cœur",
-        "format": "devinette",
-        "playlist": "corps"
-      },
-      {
-        "slug": "dents",
-        "title": "3 faits sur tes dents",
-        "format": "3-faits",
-        "playlist": "corps"
-      },
-      {
-        "slug": "volcan",
-        "title": "3 faits sur les volcans",
-        "format": "quiz-eclair",
-        "playlist": "nature"
-      },
-      {
-        "slug": "arc-en-ciel",
-        "title": "3 faits sur l'arc-en-ciel",
-        "format": "3-faits",
-        "playlist": "nature"
-      },
-      {
-        "slug": "dinosaure",
-        "title": "3 faits sur le tyrannosaure",
         "format": "vrai-ou-faux",
         "playlist": "animaux"
       },
@@ -461,9 +485,9 @@
         "playlist": "animaux"
       },
       {
-        "slug": "panda",
-        "title": "3 faits sur le panda géant",
-        "format": "3-faits",
+        "slug": "abeille",
+        "title": "3 faits sur l'abeille",
+        "format": "quiz-eclair",
         "playlist": "animaux"
       }
     ]
