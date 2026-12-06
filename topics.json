@@ -150,6 +150,16 @@
         "format": "experience",
         "playlist": "sciences",
         "duration_s": 480
+      },
+      {
+        "date": "2026-12-06",
+        "slug": "insectes",
+        "title": "Les insectes pour enfants 🐞 Fourmi, coccinelle, luciole + QUIZ | MiniWonder",
+        "youtube_id": "DIZg1uONnZU",
+        "script": "generator/ep16_insectes.py",
+        "format": "exploration",
+        "playlist": "animaux",
+        "duration_s": 444
       }
     ],
     "shorts": [
@@ -226,12 +236,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "insectes",
-        "title": "Le monde des insectes",
-        "playlist": "animaux",
-        "format": "exploration"
-      },
       {
         "slug": "meteo",
         "title": "La météo : pluie, vent, orage et neige",
@@ -561,6 +565,11 @@
     "escargot": "Lento l'escargot, coquille violette et jaune (voix lent)",
     "narval": "Nouki le narval, licorne des mers (voix (0.98, 1.16))",
     "paon": "Paolo le paon, bleu, roue verte à ocelles, aigrette (voix (1.05, 0.97))",
-    "cameleon": "Iris le caméléon, change de couleur (vert, turquoise, orange, brun), queue en spirale (voix douce)"
+    "cameleon": "Iris le caméléon, change de couleur (vert, turquoise, orange, brun), queue en spirale (voix douce)",
+    "fourmi": "Mirette la fourmi, rousse, de profil, peut porter une feuille (voix (0.95, 1.3))",
+    "chenille": "Gourmandine la chenille, segments verts à pois, très gourmande (voix (1.02, 1.16))",
+    "luciole": "Lumi la luciole, corps brun, bouclier orange, ventre lumineux qui clignote (voix (0.97, 1.22))",
+    "grillon": "Grillou le grillon, brun, de profil, chante avec ses ailes, tympans jaunes sur les pattes avant (voix (1.0, 1.1))",
+    "bousier": "Bouboule le bousier, scarabée bleu nuit, roule sa boule, se guide avec la Voie lactée (voix (1.08, 0.93))"
   }
 }
