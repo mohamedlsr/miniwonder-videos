@@ -160,6 +160,16 @@
         "format": "exploration",
         "playlist": "animaux",
         "duration_s": 444
+      },
+      {
+        "date": "2026-12-07",
+        "slug": "fusees",
+        "title": "Les fusées et les astronautes pour enfants 🚀 Grand QUIZ | MiniWonder",
+        "youtube_id": "9tBduD9LwsQ",
+        "script": "generator/ep17_fusees.py",
+        "format": "grand-quiz",
+        "playlist": "espace",
+        "duration_s": 522
       }
     ],
     "shorts": [
@@ -236,12 +246,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "fusees",
-        "title": "Les fusées et les astronautes",
-        "playlist": "espace",
-        "format": "grand-quiz"
-      },
       {
         "slug": "animaux-nuit",
         "title": "Les animaux de la nuit",
@@ -556,7 +560,7 @@
     "hippocampe": "Hippolyte l'hippocampe (voix très aiguë)",
     "etoile-de-mer": "Astrée l'étoile de mer, cousine de Mini (voix douce)",
     "baleine-bleue": "Bleuette la baleine bleue (voix grave)",
-    "lapin": "Pompon le lapin (voix (0.93, 1.3), habite un terrier, peut porter un casque d'astronaute)",
+    "lapin": "Pompon le lapin (voix (0.93, 1.3), habite un terrier, peut porter un casque d'astronaute ; astronaute dans ep17)",
     "crabe": "Crabouille le crabe (voix (1.02, 1.08))",
     "ver-de-terre": "Gigi le ver de terre, yeux toujours fermés, chapeau feuille morte (voix (1.12, 1.02))",
     "abeille": "Zézette l'abeille (voix très aiguë)",
@@ -594,6 +598,9 @@
     "chenille": "Gourmandine la chenille, segments verts à pois, très gourmande (voix (1.02, 1.16))",
     "luciole": "Lumi la luciole, corps brun, bouclier orange, ventre lumineux qui clignote (voix (0.97, 1.22))",
     "grillon": "Grillou le grillon, brun, de profil, chante avec ses ailes, tympans jaunes sur les pattes avant (voix (1.0, 1.1))",
-    "bousier": "Bouboule le bousier, scarabée bleu nuit, roule sa boule, se guide avec la Voie lactée (voix (1.08, 0.93))"
+    "bousier": "Bouboule le bousier, scarabée bleu nuit, roule sa boule, se guide avec la Voie lactée (voix (1.08, 0.93))",
+    "fusee": "Fusette la fusée, blanche, nez rouge, hublot bleu, peut décoller avec flamme (voix (1.02, 1.12), ep17_fusees.fusette)",
+    "mouche-du-vinaigre": "Mouchette la mouche du vinaigre, dorée, grands yeux rouges (voix très aiguë, ep17_fusees.mouchette)",
+    "tardigrade": "Tardi le tardigrade, ourson d'eau rose beige, huit pattes à griffes (voix (1.0, 1.28), ep17_fusees.tardigrade)"
   }
 }
