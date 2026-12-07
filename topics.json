@@ -170,6 +170,16 @@
         "format": "grand-quiz",
         "playlist": "espace",
         "duration_s": 522
+      },
+      {
+        "date": "2026-12-07",
+        "slug": "animaux-nuit",
+        "title": "Les animaux de la nuit pour enfants 🦉 Chouette, kiwi + QUIZ | MiniWonder",
+        "youtube_id": "kFJQcpDuSac",
+        "script": "generator/ep18_animaux_nuit.py",
+        "format": "pourquoi",
+        "playlist": "animaux",
+        "duration_s": 454
       }
     ],
     "shorts": [
@@ -256,12 +266,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "animaux-nuit",
-        "title": "Les animaux de la nuit",
-        "playlist": "animaux",
-        "format": "pourquoi"
-      },
       {
         "slug": "son",
         "title": "Le son : comment on entend ?",
@@ -605,6 +609,8 @@
     "bousier": "Bouboule le bousier, scarabée bleu nuit, roule sa boule, se guide avec la Voie lactée (voix (1.08, 0.93))",
     "fusee": "Fusette la fusée, blanche, nez rouge, hublot bleu, peut décoller avec flamme (voix (1.02, 1.12), ep17_fusees.fusette)",
     "mouche-du-vinaigre": "Mouchette la mouche du vinaigre, dorée, grands yeux rouges (voix très aiguë, ep17_fusees.mouchette)",
-    "tardigrade": "Tardi le tardigrade, ourson d'eau rose beige, huit pattes à griffes (voix (1.0, 1.28), ep17_fusees.tardigrade)"
+    "tardigrade": "Tardi le tardigrade, ourson d'eau rose beige, huit pattes à griffes (voix (1.0, 1.28), ep17_fusees.tardigrade)",
+    "tarsier": "Zyeux le tarsier, brun clair, yeux immenses ambrés, grandes oreilles roses, queue fine à pompon (voix (0.96, 1.3), ep18_animaux_nuit.tarsier)",
+    "kiwi": "Kiri le kiwi, boule de plumes brunes, long bec pâle avec narines au bout (voix (1.02, 1.08), ep18_animaux_nuit.kiwi)"
   }
 }
