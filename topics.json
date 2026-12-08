@@ -271,6 +271,16 @@
         "playlist": "espace",
         "format": "3-faits",
         "duration_s": 51
+      },
+      {
+        "date": "2026-12-08",
+        "slug": "dinosaure",
+        "title": "Vrai ou faux : le tyrannosaure 🦖 #Shorts",
+        "youtube_id": "33TBJ16RaXc",
+        "script": "generator/short_dinosaure.py",
+        "playlist": "animaux",
+        "format": "vrai-ou-faux",
+        "duration_s": 55
       }
     ]
   },
@@ -398,12 +408,6 @@
       }
     ],
     "shorts": [
-      {
-        "slug": "dinosaure",
-        "title": "3 faits sur le tyrannosaure",
-        "format": "vrai-ou-faux",
-        "playlist": "animaux"
-      },
       {
         "slug": "dents",
         "title": "3 faits sur tes dents",
