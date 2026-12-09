@@ -301,6 +301,16 @@
         "playlist": "animaux",
         "format": "vrai-ou-faux",
         "duration_s": 55
+      },
+      {
+        "date": "2026-12-09",
+        "slug": "dents",
+        "title": "3 faits incroyables sur tes dents 🦷 #Shorts",
+        "youtube_id": "SjSxuLtMFUM",
+        "script": "generator/short_dents.py",
+        "playlist": "corps",
+        "format": "3-faits",
+        "duration_s": 55
       }
     ]
   },
@@ -416,12 +426,6 @@
       }
     ],
     "shorts": [
-      {
-        "slug": "dents",
-        "title": "3 faits sur tes dents",
-        "format": "3-faits",
-        "playlist": "corps"
-      },
       {
         "slug": "lion",
         "title": "3 faits incroyables sur le lion",
