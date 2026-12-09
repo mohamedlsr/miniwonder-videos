@@ -210,6 +210,16 @@
         "format": "exploration",
         "playlist": "espace",
         "duration_s": 481
+      },
+      {
+        "date": "2026-12-09",
+        "slug": "ferme",
+        "title": "Les animaux de la ferme et leurs petits 🐄 Grand QUIZ pour enfants | MiniWonder",
+        "youtube_id": "2lIMg_IsY9w",
+        "script": "generator/ep22_ferme.py",
+        "format": "grand-quiz",
+        "playlist": "animaux",
+        "duration_s": 503
       }
     ],
     "shorts": [
@@ -317,12 +327,6 @@
   "ideas": {
     "videos": [
       {
-        "slug": "ferme",
-        "title": "Les animaux de la ferme et leurs petits",
-        "playlist": "animaux",
-        "format": "grand-quiz"
-      },
-      {
         "slug": "coeur",
         "title": "Le cœur et le sang",
         "playlist": "corps",
@@ -423,6 +427,24 @@
         "title": "Le grand quiz du corps humain",
         "playlist": "corps",
         "format": "grand-quiz"
+      },
+      {
+        "slug": "riviere",
+        "title": "La rivière : de la source à la mer",
+        "playlist": "nature",
+        "format": "aventure"
+      },
+      {
+        "slug": "ombres-lumiere",
+        "title": "La lumière et les ombres : expériences",
+        "playlist": "sciences",
+        "format": "experience"
+      },
+      {
+        "slug": "animaux-bebes-sauvages",
+        "title": "Les bébés des animaux sauvages",
+        "playlist": "animaux",
+        "format": "pourquoi"
       }
     ],
     "shorts": [
@@ -636,6 +658,22 @@
     "grenouille": "Croâline la grenouille, verte, assise, grands yeux sur le dessus de la tête (voix (1.06, 0.97), ep20_metamorphose.grenouille)",
     "tetard": "Têtou le têtard, brun olive, grande queue, peut avoir ses pattes arrière (voix (0.96, 1.32), ep20_metamorphose.tetard, paramètre legs)",
     "albatros": "Alba l'albatros hurleur, blanche, ailes grises ouvertes, bec rose à pointe jaune (voix (1.04, 1.06), ep21_meteo.alba)",
-    "marmotte": "Roupille la marmotte, brune, toujours ensommeillée, bonnet de nuit bleu (voix (1.22, 0.98), ep21_meteo.marmotte)"
+    "marmotte": "Roupille la marmotte, brune, toujours ensommeillée, bonnet de nuit bleu (voix (1.22, 0.98), ep21_meteo.marmotte)",
+    "vache": "Marguerite la vache, blanche à taches noires, cornes, cloche jaune (voix (1.1, 0.9), ep22_ferme.vache)",
+    "veau": "Praline le veau (voix (0.96, 1.26), ep22_ferme.vache(baby=True))",
+    "truie": "Patouille la truie, rose (voix (1.06, 1.0), ep22_ferme.cochon, paramètre mud)",
+    "porcelet": "Gadoue le porcelet (voix très aiguë, ep22_ferme.cochon(baby=True))",
+    "brebis": "Frisette la brebis, laine frisée crème (voix douce, ep22_ferme.mouton, paramètre shorn)",
+    "agneau": "Bouclette l'agneau (voix (0.94, 1.34), ep22_ferme.mouton(baby=True))",
+    "chien-de-berger": "Truffe le chien est aussi chien de berger (ep22)",
+    "jument": "Comète la jument, baie, étoile blanche sur le front (voix (1.06, 0.98), ep22_ferme.cheval)",
+    "poulain": "Galopin le poulain (voix (0.97, 1.22), ep22_ferme.cheval(baby=True))",
+    "chevre": "Cabriole la chèvre, blanche, cornes, barbiche, pupilles rectangulaires (voix (1.0, 1.12), ep22_ferme.chevre)",
+    "chevreau": "Grignote le chevreau, caramel tacheté (voix (0.93, 1.36), ep22_ferme.chevre(baby=True))",
+    "cane": "Barbotine la cane, blanche, bec orange (voix (1.03, 1.08), ep22_ferme.cane)",
+    "caneton": "Plouf le caneton, jaune (voix très aiguë, ep22_ferme.cane(baby=True))",
+    "ane": "Caboche l'âne, gris, très grandes oreilles (voix (1.12, 0.88), ep22_ferme.ane)",
+    "anon": "Pistache l'ânon (voix (0.96, 1.28), ep22_ferme.ane(baby=True))",
+    "poule": "Cocotte la poule rousse, crête rouge, maman de Piou (voix (1.04, 1.06), ep22_ferme.poule ; ep22_ferme.piou_oeuf = Piou dans son œuf)"
   }
 }
