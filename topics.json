@@ -200,6 +200,16 @@
         "format": "aventure",
         "playlist": "animaux",
         "duration_s": 514
+      },
+      {
+        "date": "2026-12-09",
+        "slug": "meteo",
+        "title": "La météo pour enfants ☀️ Pluie, vent, orage, neige + QUIZ | MiniWonder",
+        "youtube_id": "384pDAfUUas",
+        "script": "generator/ep21_meteo.py",
+        "format": "exploration",
+        "playlist": "espace",
+        "duration_s": 481
       }
     ],
     "shorts": [
@@ -296,12 +306,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "meteo",
-        "title": "La météo : pluie, vent, orage et neige",
-        "playlist": "espace",
-        "format": "exploration"
-      },
       {
         "slug": "ferme",
         "title": "Les animaux de la ferme et leurs petits",
@@ -546,7 +550,7 @@
     "lion": "Léo le lion (voix grave)",
     "elephant": "Ella l'éléphante (voix douce)",
     "goutte": "Plic la goutte d'eau (voix (0.97, 1.22), art.drop)",
-    "nuage": "Cumulo le nuage",
+    "nuage": "Cumulo le nuage, blanc ou gris (voix (1.1, 0.96), ep02_eau.cumulo(blink, mouth, grey, size))",
     "poisson": "Bulle le poisson (voix aiguë)",
     "plante": "Pousse la plante, jeune haricot dans un pot en terre cuite, visage sur le pot (voix aiguë)",
     "soleil": "Sol le Soleil (voix grave)",
@@ -599,7 +603,7 @@
     "iguane-marin": "Galapa l'iguane marin des Galápagos, gris foncé à taches vertes, sel blanc sur la tête, éternue (voix (1.03, 1.06))",
     "macaque": "Kiko le macaque du Japon, frimousse rouge, aime les bains chauds (voix (0.97, 1.2))",
     "maleo": "Malou le maléo, plumes noires, ventre rose, casque noir (voix (1.0, 1.14))",
-    "ecureuil": "Caramel l'écureuil roux, assis avec sa noisette (voix (0.97, 1.2))",
+    "ecureuil": "Caramel l'écureuil roux, assis avec sa noisette (voix (0.97, 1.2), ep13_foret.ecureuil)",
     "herisson": "Piquou le hérisson (voix aiguë)",
     "pic-epeiche": "Toc le pic épeiche, noir et blanc, tache rouge (voix (1.0, 1.14))",
     "cerf": "Cerfeuil le cerf, bois beiges (voix grave)",
@@ -626,6 +630,8 @@
     "kiwi": "Kiri le kiwi, boule de plumes brunes, long bec pâle avec narines au bout (voix (1.02, 1.08), ep18_animaux_nuit.kiwi)",
     "fennec": "Sablo le fennec, couleur sable, oreilles géantes roses dedans, queue touffue au bout noir (voix (0.98, 1.2), ep19_son.fennec)",
     "grenouille": "Croâline la grenouille, verte, assise, grands yeux sur le dessus de la tête (voix (1.06, 0.97), ep20_metamorphose.grenouille)",
-    "tetard": "Têtou le têtard, brun olive, grande queue, peut avoir ses pattes arrière (voix (0.96, 1.32), ep20_metamorphose.tetard, paramètre legs)"
+    "tetard": "Têtou le têtard, brun olive, grande queue, peut avoir ses pattes arrière (voix (0.96, 1.32), ep20_metamorphose.tetard, paramètre legs)",
+    "albatros": "Alba l'albatros hurleur, blanche, ailes grises ouvertes, bec rose à pointe jaune (voix (1.04, 1.06), ep21_meteo.alba)",
+    "marmotte": "Roupille la marmotte, brune, toujours ensommeillée, bonnet de nuit bleu (voix (1.22, 0.98), ep21_meteo.marmotte)"
   }
 }
