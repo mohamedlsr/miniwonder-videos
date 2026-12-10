@@ -331,6 +331,16 @@
         "playlist": "corps",
         "format": "3-faits",
         "duration_s": 55
+      },
+      {
+        "date": "2026-12-10",
+        "slug": "papillon",
+        "title": "Vrai ou faux : le papillon 🦋 #Shorts",
+        "youtube_id": "HKQuH3CB-kc",
+        "script": "generator/short_papillon.py",
+        "playlist": "animaux",
+        "format": "vrai-ou-faux",
+        "duration_s": 54
       }
     ]
   },
@@ -510,12 +520,6 @@
         "slug": "fourmi",
         "title": "3 faits sur la fourmi",
         "format": "3-faits",
-        "playlist": "animaux"
-      },
-      {
-        "slug": "papillon",
-        "title": "3 faits sur le papillon",
-        "format": "vrai-ou-faux",
         "playlist": "animaux"
       },
       {
