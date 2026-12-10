@@ -230,6 +230,16 @@
         "format": "pourquoi",
         "playlist": "corps",
         "duration_s": 448
+      },
+      {
+        "date": "2026-12-10",
+        "slug": "abeilles",
+        "title": "Les abeilles pour enfants 🐝 Ruche, miel, danse + QUIZ | MiniWonder",
+        "youtube_id": "I5oOF5czquQ",
+        "script": "generator/ep24_abeilles.py",
+        "format": "exploration",
+        "playlist": "animaux",
+        "duration_s": 485
       }
     ],
     "shorts": [
@@ -347,12 +357,6 @@
   "ideas": {
     "videos": [
       {
-        "slug": "abeilles",
-        "title": "Les abeilles et le miel",
-        "playlist": "animaux",
-        "format": "exploration"
-      },
-      {
         "slug": "glace-vapeur",
         "title": "L'eau : glace, liquide et vapeur",
         "playlist": "sciences",
@@ -465,6 +469,12 @@
         "title": "Les muscles : comment on bouge ?",
         "playlist": "corps",
         "format": "exploration"
+      },
+      {
+        "slug": "fourmis",
+        "title": "La vie secrète des fourmis",
+        "playlist": "animaux",
+        "format": "aventure"
       }
     ],
     "shorts": [
@@ -627,7 +637,7 @@
     "lapin": "Pompon le lapin (voix (0.93, 1.3), habite un terrier, peut porter un casque d'astronaute ; astronaute dans ep17 et short_lune)",
     "crabe": "Crabouille le crabe (voix (1.02, 1.08))",
     "ver-de-terre": "Gigi le ver de terre, yeux toujours fermés, chapeau feuille morte (voix (1.12, 1.02))",
-    "abeille": "Zézette l'abeille (voix très aiguë)",
+    "abeille": "Zézette l'abeille, ouvrière butineuse (voix très aiguë, ep09_plante.abeille)",
     "tournesol": "Tourni le tournesol (voix moyenne)",
     "os": "Osselet le petit os, os blanc avec bras et baskets rouges (voix (1.0, 1.15))",
     "girafe": "Zaza la girafe (voix (1.04, 1.04), art.giraffe)",
@@ -692,6 +702,10 @@
     "coeur": "Boumi le cœur, cœur rouge framboise, bandeau jaune, baskets blanches (voix (1.0, 1.14), ep23_coeur.boumi, paramètre pulse)",
     "globule-rouge": "Rubis le globule rouge, porte une bulle O2 (voix (0.96, 1.24), ep23_coeur.rubis)",
     "globule-blanc": "Blanco le globule blanc, boule lilas pâle, badge bouclier, gardien contre les microbes (voix (1.06, 0.98), ep23_coeur.blanco)",
-    "colibri": "Zéphyr le colibri, vert brillant, gorge rose, long bec (voix (0.9, 1.42), ep23_coeur.colibri, paramètre wing 0/1)"
+    "colibri": "Zéphyr le colibri, vert brillant, gorge rose, long bec (voix (0.9, 1.42), ep23_coeur.colibri, paramètre wing 0/1)",
+    "reine-abeille": "Mellie la reine des abeilles, long abdomen, petite couronne (voix douce, ep24_abeilles.reine)",
+    "faux-bourdon": "Balthazar le faux-bourdon, énormes yeux, ne pique pas (voix (1.08, 0.94), ep24_abeilles.faux_bourdon)",
+    "bourdon": "Pelote le bourdon, rond et poilu, bout blanc (voix (1.1, 0.9), ep24_abeilles.bourdon)",
+    "pomme": "Croquine la pomme, rouge avec une feuille (voix (0.98, 1.22), ep24_abeilles.pomme)"
   }
 }
