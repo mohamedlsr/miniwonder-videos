@@ -449,6 +449,12 @@
         "title": "Les bébés des animaux sauvages",
         "playlist": "animaux",
         "format": "pourquoi"
+      },
+      {
+        "slug": "muscles",
+        "title": "Les muscles : comment on bouge ?",
+        "playlist": "corps",
+        "format": "exploration"
       }
     ],
     "shorts": [
