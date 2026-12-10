@@ -220,6 +220,16 @@
         "format": "grand-quiz",
         "playlist": "animaux",
         "duration_s": 503
+      },
+      {
+        "date": "2026-12-10",
+        "slug": "coeur",
+        "title": "Le cœur et le sang pour enfants ❤️ Pourquoi le cœur bat ? + QUIZ | MiniWonder",
+        "youtube_id": "53hp68p8mc8",
+        "script": "generator/ep23_coeur.py",
+        "format": "pourquoi",
+        "playlist": "corps",
+        "duration_s": 448
       }
     ],
     "shorts": [
@@ -326,12 +336,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "coeur",
-        "title": "Le cœur et le sang",
-        "playlist": "corps",
-        "format": "pourquoi"
-      },
       {
         "slug": "abeilles",
         "title": "Les abeilles et le miel",
@@ -674,6 +678,10 @@
     "caneton": "Plouf le caneton, jaune (voix très aiguë, ep22_ferme.cane(baby=True))",
     "ane": "Caboche l'âne, gris, très grandes oreilles (voix (1.12, 0.88), ep22_ferme.ane)",
     "anon": "Pistache l'ânon (voix (0.96, 1.28), ep22_ferme.ane(baby=True))",
-    "poule": "Cocotte la poule rousse, crête rouge, maman de Piou (voix (1.04, 1.06), ep22_ferme.poule ; ep22_ferme.piou_oeuf = Piou dans son œuf)"
+    "poule": "Cocotte la poule rousse, crête rouge, maman de Piou (voix (1.04, 1.06), ep22_ferme.poule ; ep22_ferme.piou_oeuf = Piou dans son œuf)",
+    "coeur": "Boumi le cœur, cœur rouge framboise, bandeau jaune, baskets blanches (voix (1.0, 1.14), ep23_coeur.boumi, paramètre pulse)",
+    "globule-rouge": "Rubis le globule rouge, porte une bulle O2 (voix (0.96, 1.24), ep23_coeur.rubis)",
+    "globule-blanc": "Blanco le globule blanc, boule lilas pâle, badge bouclier, gardien contre les microbes (voix (1.06, 0.98), ep23_coeur.blanco)",
+    "colibri": "Zéphyr le colibri, vert brillant, gorge rose, long bec (voix (0.9, 1.42), ep23_coeur.colibri, paramètre wing 0/1)"
   }
 }
