@@ -1,711 +1,716 @@
 {
-  "published": {
-    "videos": [
-      {
-        "date": "2026-11-26",
-        "slug": "savane",
-        "title": "Les animaux de la savane",
-        "youtube_id": "5JW5HKtCFb8",
-        "script": "generator/ep1b.py",
-        "playlist": "animaux",
-        "format": "exploration",
-        "duration_s": 202
-      },
-      {
-        "date": "2026-11-27",
-        "slug": "eau",
-        "title": "Le cycle de l'eau pour enfants 💧 Pluie, nuage, neige + QUIZ | MiniWonder",
-        "youtube_id": "BZBo5Pqjj9s",
-        "script": "generator/ep02_eau.py",
-        "playlist": "nature",
-        "format": "aventure",
-        "duration_s": 470
-      },
-      {
-        "date": "2026-11-30",
-        "slug": "systeme-solaire",
-        "title": "Les planètes pour enfants 🪐 Le système solaire, Soleil + QUIZ | MiniWonder",
-        "youtube_id": "QPXtKhXDVEY",
-        "script": "generator/ep03_systeme_solaire.py",
-        "playlist": "espace",
-        "format": "exploration",
-        "duration_s": 423
-      },
-      {
-        "date": "2026-11-30",
-        "slug": "dinosaures",
-        "title": "Les dinosaures pour enfants 🦕 Grand QUIZ T. rex, fossiles | MiniWonder",
-        "youtube_id": "uxKZy0dcTvI",
-        "script": "generator/ep04_dinosaures.py",
-        "playlist": "animaux",
-        "format": "grand-quiz",
-        "duration_s": 502
-      },
-      {
-        "date": "2026-12-01",
-        "slug": "cinq-sens",
-        "title": "Les 5 sens pour enfants 👃 Vue, ouïe, goût, toucher + QUIZ | MiniWonder",
-        "youtube_id": "m_9wq0OFMa8",
-        "script": "generator/ep05_cinq_sens.py",
-        "playlist": "corps",
-        "format": "pourquoi",
-        "duration_s": 400
-      },
-      {
-        "date": "2026-12-01",
-        "slug": "aimants",
-        "title": "Les aimants pour enfants 🧲 3 expériences faciles + QUIZ | MiniWonder",
-        "youtube_id": "-soWBc3WVCg",
-        "script": "generator/ep06_aimants.py",
-        "playlist": "sciences",
-        "format": "experience",
-        "duration_s": 476
-      },
-      {
-        "date": "2026-12-02",
-        "slug": "ocean",
-        "title": "Les animaux de l'océan pour enfants 🐳 Baleine, poulpe + QUIZ | MiniWonder",
-        "youtube_id": "Um1pFxkWnf4",
-        "script": "generator/ep07_ocean.py",
-        "playlist": "animaux",
-        "format": "exploration",
-        "duration_s": 432
-      },
-      {
-        "date": "2026-12-02",
-        "slug": "lune",
-        "title": "La Lune pour enfants 🌙 Phases, cratères, marées + QUIZ | MiniWonder",
-        "youtube_id": "-WVpVRciNoU",
-        "script": "generator/ep08_lune.py",
-        "playlist": "espace",
-        "format": "pourquoi",
-        "duration_s": 412
-      },
-      {
-        "date": "2026-12-03",
-        "slug": "plante",
-        "title": "Comment pousse une plante ? 🌱 3 expériences pour enfants + QUIZ | MiniWonder",
-        "youtube_id": "eePJcO2NFYE",
-        "script": "generator/ep09_plante.py",
-        "playlist": "nature",
-        "format": "experience",
-        "duration_s": 459
-      },
-      {
-        "date": "2026-12-03",
-        "slug": "squelette",
-        "title": "Le squelette pour enfants 🦴 Os et muscles + QUIZ | MiniWonder",
-        "youtube_id": "V6siaINBLVo",
-        "script": "generator/ep10_squelette.py",
-        "playlist": "corps",
-        "format": "exploration",
-        "duration_s": 483
-      },
-      {
-        "date": "2026-12-04",
-        "slug": "banquise",
-        "title": "Les animaux des pôles pour enfants 🐧 Banquise, ours polaire, manchot | MiniWonder",
-        "youtube_id": "dmApsLmTW_U",
-        "script": "generator/ep11_banquise.py",
-        "format": "aventure",
-        "playlist": "animaux",
-        "duration_s": 480
-      },
-      {
-        "date": "2026-12-04",
-        "slug": "volcans",
-        "title": "Les volcans pour enfants 🌋 Lave, îles, animaux + QUIZ | MiniWonder",
-        "youtube_id": "aexFXrWxKaI",
-        "script": "generator/ep12_volcans.py",
-        "format": "pourquoi",
-        "playlist": "nature",
-        "duration_s": 438
-      },
-      {
-        "date": "2026-12-05",
-        "slug": "foret",
-        "title": "Les animaux de la forêt pour enfants 🦔 Grand QUIZ écureuil, hérisson | MiniWonder",
-        "youtube_id": "dGZ6AG8fS-4",
-        "script": "generator/ep13_foret.py",
-        "format": "grand-quiz",
-        "playlist": "animaux",
-        "duration_s": 442
-      },
-      {
-        "date": "2026-12-05",
-        "slug": "dents",
-        "title": "Les dents pour enfants 🦷 Dents de lait, brossage + QUIZ | MiniWonder",
-        "youtube_id": "804SPssfk0g",
-        "script": "generator/ep14_dents.py",
-        "format": "pourquoi",
-        "playlist": "corps",
-        "duration_s": 422
-      },
-      {
-        "date": "2026-12-06",
-        "slug": "arc-en-ciel",
-        "title": "Comment se forme un arc-en-ciel ? 🌈 Expériences pour enfants + QUIZ | MiniWonder",
-        "youtube_id": "lq9sQFrnmQ0",
-        "script": "generator/ep15_arc_en_ciel.py",
-        "format": "experience",
-        "playlist": "sciences",
-        "duration_s": 480
-      },
-      {
-        "date": "2026-12-06",
-        "slug": "insectes",
-        "title": "Les insectes pour enfants 🐞 Fourmi, coccinelle, luciole + QUIZ | MiniWonder",
-        "youtube_id": "DIZg1uONnZU",
-        "script": "generator/ep16_insectes.py",
-        "format": "exploration",
-        "playlist": "animaux",
-        "duration_s": 444
-      },
-      {
-        "date": "2026-12-07",
-        "slug": "fusees",
-        "title": "Les fusées et les astronautes pour enfants 🚀 Grand QUIZ | MiniWonder",
-        "youtube_id": "9tBduD9LwsQ",
-        "script": "generator/ep17_fusees.py",
-        "format": "grand-quiz",
-        "playlist": "espace",
-        "duration_s": 522
-      },
-      {
-        "date": "2026-12-07",
-        "slug": "animaux-nuit",
-        "title": "Les animaux de la nuit pour enfants 🦉 Chouette, kiwi + QUIZ | MiniWonder",
-        "youtube_id": "kFJQcpDuSac",
-        "script": "generator/ep18_animaux_nuit.py",
-        "format": "pourquoi",
-        "playlist": "animaux",
-        "duration_s": 454
-      },
-      {
-        "date": "2026-12-08",
-        "slug": "son",
-        "title": "Le son pour enfants 👂 Comment on entend ? Expériences + QUIZ | MiniWonder",
-        "youtube_id": "UDqqLbf3Ev4",
-        "script": "generator/ep19_son.py",
-        "format": "experience",
-        "playlist": "sciences",
-        "duration_s": 489
-      },
-      {
-        "date": "2026-12-08",
-        "slug": "metamorphose",
-        "title": "De la chenille au papillon pour enfants 🦋 Métamorphose, têtard + QUIZ | MiniWonder",
-        "youtube_id": "aj-q045Xu0w",
-        "script": "generator/ep20_metamorphose.py",
-        "format": "aventure",
-        "playlist": "animaux",
-        "duration_s": 514
-      },
-      {
-        "date": "2026-12-09",
-        "slug": "meteo",
-        "title": "La météo pour enfants ☀️ Pluie, vent, orage, neige + QUIZ | MiniWonder",
-        "youtube_id": "384pDAfUUas",
-        "script": "generator/ep21_meteo.py",
-        "format": "exploration",
-        "playlist": "espace",
-        "duration_s": 481
-      },
-      {
-        "date": "2026-12-09",
-        "slug": "ferme",
-        "title": "Les animaux de la ferme et leurs petits 🐄 Grand QUIZ pour enfants | MiniWonder",
-        "youtube_id": "2lIMg_IsY9w",
-        "script": "generator/ep22_ferme.py",
-        "format": "grand-quiz",
-        "playlist": "animaux",
-        "duration_s": 503
-      },
-      {
-        "date": "2026-12-10",
-        "slug": "coeur",
-        "title": "Le cœur et le sang pour enfants ❤️ Pourquoi le cœur bat ? + QUIZ | MiniWonder",
-        "youtube_id": "53hp68p8mc8",
-        "script": "generator/ep23_coeur.py",
-        "format": "pourquoi",
-        "playlist": "corps",
-        "duration_s": 448
-      },
-      {
-        "date": "2026-12-10",
-        "slug": "abeilles",
-        "title": "Les abeilles pour enfants 🐝 Ruche, miel, danse + QUIZ | MiniWonder",
-        "youtube_id": "I5oOF5czquQ",
-        "script": "generator/ep24_abeilles.py",
-        "format": "exploration",
-        "playlist": "animaux",
-        "duration_s": 485
-      }
-    ],
-    "shorts": [
-      {
-        "date": "2026-11-26",
-        "slug": "girafe",
-        "title": "3 faits incroyables sur la girafe",
-        "youtube_id": "DQVnjFHoctE",
-        "script": "generator/short_girafe.py",
-        "playlist": "animaux",
-        "format": "3-faits"
-      },
-      {
-        "date": "2026-11-27",
-        "slug": "nuages",
-        "title": "Vrai ou faux : les nuages ☁️ #Shorts",
-        "youtube_id": "ZieqcJQCziI",
-        "script": "generator/short_nuages.py",
-        "playlist": "espace",
-        "format": "vrai-ou-faux",
-        "duration_s": 54
-      },
-      {
-        "date": "2026-11-30",
-        "slug": "elephant",
-        "title": "3 faits incroyables sur l'éléphant 🐘 #Shorts",
-        "youtube_id": "f0bMf2DNVvo",
-        "script": "generator/short_elephant.py",
-        "playlist": "animaux",
-        "format": "3-faits",
-        "duration_s": 52
-      },
-      {
-        "date": "2026-12-01",
-        "slug": "soleil",
-        "title": "Quiz éclair : le Soleil ☀️ #Shorts",
-        "youtube_id": "Za1Pf5R8G_Y",
-        "script": "generator/short_soleil.py",
-        "playlist": "espace",
-        "format": "quiz-eclair",
-        "duration_s": 55
-      },
-      {
-        "date": "2026-12-02",
-        "slug": "pieuvre",
-        "title": "3 faits incroyables sur la pieuvre 🐙 #Shorts",
-        "youtube_id": "9fr7uuqlty0",
-        "script": "generator/short_pieuvre.py",
-        "playlist": "animaux",
-        "format": "3-faits",
-        "duration_s": 50
-      },
-      {
-        "date": "2026-12-03",
-        "slug": "graine",
-        "title": "Quiz éclair : les graines 🌱 #Shorts",
-        "youtube_id": "hId7ogZcDPY",
-        "script": "generator/short_graine.py",
-        "playlist": "nature",
-        "format": "quiz-eclair",
-        "duration_s": 52
-      },
-      {
-        "date": "2026-12-04",
-        "slug": "manchot",
-        "title": "Devinette : qui suis-je ? Le manchot 🐧 #Shorts",
-        "youtube_id": "G1uy3ObeBns",
-        "script": "generator/short_manchot.py",
-        "playlist": "animaux",
-        "format": "devinette",
-        "duration_s": 52
-      },
-      {
-        "date": "2026-12-07",
-        "slug": "lune",
-        "title": "3 faits incroyables sur la Lune 🌙 #Shorts",
-        "youtube_id": "lR6-dSOE3hc",
-        "script": "generator/short_lune.py",
-        "playlist": "espace",
-        "format": "3-faits",
-        "duration_s": 51
-      },
-      {
-        "date": "2026-12-08",
-        "slug": "dinosaure",
-        "title": "Vrai ou faux : le tyrannosaure 🦖 #Shorts",
-        "youtube_id": "33TBJ16RaXc",
-        "script": "generator/short_dinosaure.py",
-        "playlist": "animaux",
-        "format": "vrai-ou-faux",
-        "duration_s": 55
-      },
-      {
-        "date": "2026-12-09",
-        "slug": "dents",
-        "title": "3 faits incroyables sur tes dents 🦷 #Shorts",
-        "youtube_id": "SjSxuLtMFUM",
-        "script": "generator/short_dents.py",
-        "playlist": "corps",
-        "format": "3-faits",
-        "duration_s": 55
-      },
-      {
-        "date": "2026-12-10",
-        "slug": "papillon",
-        "title": "Vrai ou faux : le papillon 🦋 #Shorts",
-        "youtube_id": "HKQuH3CB-kc",
-        "script": "generator/short_papillon.py",
-        "playlist": "animaux",
-        "format": "vrai-ou-faux",
-        "duration_s": 54
-      }
-    ]
-  },
-  "ideas": {
-    "videos": [
-      {
-        "slug": "glace-vapeur",
-        "title": "L'eau : glace, liquide et vapeur",
-        "playlist": "sciences",
-        "format": "experience"
-      },
-      {
-        "slug": "animaux-records",
-        "title": "Les records des animaux : le plus grand, le plus rapide, le plus fort",
-        "playlist": "animaux",
-        "format": "grand-quiz"
-      },
-      {
-        "slug": "recyclage",
-        "title": "Le recyclage : trier pour la planète",
-        "playlist": "nature",
-        "format": "aventure"
-      },
-      {
-        "slug": "oiseaux",
-        "title": "Les oiseaux et leurs nids",
-        "playlist": "animaux",
-        "format": "pourquoi"
-      },
-      {
-        "slug": "etoiles",
-        "title": "Les étoiles et les constellations",
-        "playlist": "espace",
-        "format": "exploration"
-      },
-      {
-        "slug": "reptiles-prehistoriques",
-        "title": "Les géants des mers et du ciel au temps des dinosaures",
-        "playlist": "animaux",
-        "format": "grand-quiz"
-      },
-      {
-        "slug": "digestion",
-        "title": "Le voyage de la nourriture dans le corps",
-        "playlist": "corps",
-        "format": "aventure"
-      },
-      {
-        "slug": "jungle",
-        "title": "Les animaux de la forêt tropicale",
-        "playlist": "animaux",
-        "format": "pourquoi"
-      },
-      {
-        "slug": "flotte-coule",
-        "title": "Qu'est-ce qui flotte et qu'est-ce qui coule ?",
-        "playlist": "sciences",
-        "format": "experience"
-      },
-      {
-        "slug": "desert",
-        "title": "Les animaux du désert",
-        "playlist": "animaux",
-        "format": "exploration"
-      },
-      {
-        "slug": "continents",
-        "title": "Les continents et les océans du monde",
-        "playlist": "nature",
-        "format": "grand-quiz"
-      },
-      {
-        "slug": "sommeil",
-        "title": "Pourquoi on dort ?",
-        "playlist": "corps",
-        "format": "pourquoi"
-      },
-      {
-        "slug": "saisons",
-        "title": "Les quatre saisons",
-        "playlist": "nature",
-        "format": "aventure"
-      },
-      {
-        "slug": "ciel-bleu",
-        "title": "Pourquoi le ciel est bleu ? Les grandes questions du ciel",
-        "playlist": "espace",
-        "format": "pourquoi"
-      },
-      {
-        "slug": "quiz-corps",
-        "title": "Le grand quiz du corps humain",
-        "playlist": "corps",
-        "format": "grand-quiz"
-      },
-      {
-        "slug": "riviere",
-        "title": "La rivière : de la source à la mer",
-        "playlist": "nature",
-        "format": "aventure"
-      },
-      {
-        "slug": "ombres-lumiere",
-        "title": "La lumière et les ombres : expériences",
-        "playlist": "sciences",
-        "format": "experience"
-      },
-      {
-        "slug": "animaux-bebes-sauvages",
-        "title": "Les bébés des animaux sauvages",
-        "playlist": "animaux",
-        "format": "pourquoi"
-      },
-      {
-        "slug": "muscles",
-        "title": "Les muscles : comment on bouge ?",
-        "playlist": "corps",
-        "format": "exploration"
-      },
-      {
-        "slug": "fourmis",
-        "title": "La vie secrète des fourmis",
-        "playlist": "animaux",
-        "format": "aventure"
-      }
-    ],
-    "shorts": [
-      {
-        "slug": "lion",
-        "title": "3 faits incroyables sur le lion",
-        "format": "vrai-ou-faux",
-        "playlist": "animaux"
-      },
-      {
-        "slug": "arc-en-ciel",
-        "title": "3 faits sur l'arc-en-ciel",
-        "format": "3-faits",
-        "playlist": "nature"
-      },
-      {
-        "slug": "zebre",
-        "title": "3 faits incroyables sur le zèbre",
-        "format": "devinette",
-        "playlist": "animaux"
-      },
-      {
-        "slug": "volcan",
-        "title": "3 faits sur les volcans",
-        "format": "quiz-eclair",
-        "playlist": "nature"
-      },
-      {
-        "slug": "escargot",
-        "title": "3 faits sur l'escargot",
-        "format": "3-faits",
-        "playlist": "animaux"
-      },
-      {
-        "slug": "coeur",
-        "title": "3 faits sur ton cœur",
-        "format": "devinette",
-        "playlist": "corps"
-      },
-      {
-        "slug": "hibou",
-        "title": "3 faits sur le hibou",
-        "format": "3-faits",
-        "playlist": "animaux"
-      },
-      {
-        "slug": "dauphin",
-        "title": "3 faits sur le dauphin",
-        "format": "vrai-ou-faux",
-        "playlist": "animaux"
-      },
-      {
-        "slug": "fourmi",
-        "title": "3 faits sur la fourmi",
-        "format": "3-faits",
-        "playlist": "animaux"
-      },
-      {
-        "slug": "panda",
-        "title": "3 faits sur le panda géant",
-        "format": "3-faits",
-        "playlist": "animaux"
-      },
-      {
-        "slug": "tortue",
-        "title": "3 faits sur la tortue",
-        "format": "devinette",
-        "playlist": "animaux"
-      },
-      {
-        "slug": "requin",
-        "title": "3 faits sur le requin-baleine",
-        "format": "quiz-eclair",
-        "playlist": "animaux"
-      },
-      {
-        "slug": "kangourou",
-        "title": "3 faits sur le kangourou",
-        "format": "vrai-ou-faux",
-        "playlist": "animaux"
-      },
-      {
-        "slug": "chameau",
-        "title": "3 faits sur le chameau",
-        "format": "devinette",
-        "playlist": "animaux"
-      },
-      {
-        "slug": "abeille",
-        "title": "3 faits sur l'abeille",
-        "format": "quiz-eclair",
-        "playlist": "animaux"
-      }
-    ]
-  },
-  "playlists": {
-    "animaux": {
-      "id": "PLKqh4aZqSKUQ",
-      "title": "Les animaux pour enfants 🦁 | MiniWonder"
+    "published": {
+        "videos": [
+            {
+                "date": "2026-11-26",
+                "slug": "savane",
+                "title": "Les animaux de la savane",
+                "youtube_id": "5JW5HKtCFb8",
+                "script": "generator/ep1b.py",
+                "playlist": "animaux",
+                "format": "exploration",
+                "duration_s": 202
+            },
+            {
+                "date": "2026-11-27",
+                "slug": "eau",
+                "title": "Le cycle de l'eau pour enfants 💧 Pluie, nuage, neige + QUIZ | MiniWonder",
+                "youtube_id": "BZBo5Pqjj9s",
+                "script": "generator/ep02_eau.py",
+                "playlist": "nature",
+                "format": "aventure",
+                "duration_s": 470
+            },
+            {
+                "date": "2026-11-30",
+                "slug": "systeme-solaire",
+                "title": "Les planètes pour enfants 🪐 Le système solaire, Soleil + QUIZ | MiniWonder",
+                "youtube_id": "QPXtKhXDVEY",
+                "script": "generator/ep03_systeme_solaire.py",
+                "playlist": "espace",
+                "format": "exploration",
+                "duration_s": 423
+            },
+            {
+                "date": "2026-11-30",
+                "slug": "dinosaures",
+                "title": "Les dinosaures pour enfants 🦕 Grand QUIZ T. rex, fossiles | MiniWonder",
+                "youtube_id": "uxKZy0dcTvI",
+                "script": "generator/ep04_dinosaures.py",
+                "playlist": "animaux",
+                "format": "grand-quiz",
+                "duration_s": 502
+            },
+            {
+                "date": "2026-12-01",
+                "slug": "cinq-sens",
+                "title": "Les 5 sens pour enfants 👃 Vue, ouïe, goût, toucher + QUIZ | MiniWonder",
+                "youtube_id": "m_9wq0OFMa8",
+                "script": "generator/ep05_cinq_sens.py",
+                "playlist": "corps",
+                "format": "pourquoi",
+                "duration_s": 400
+            },
+            {
+                "date": "2026-12-01",
+                "slug": "aimants",
+                "title": "Les aimants pour enfants 🧲 3 expériences faciles + QUIZ | MiniWonder",
+                "youtube_id": "-soWBc3WVCg",
+                "script": "generator/ep06_aimants.py",
+                "playlist": "sciences",
+                "format": "experience",
+                "duration_s": 476
+            },
+            {
+                "date": "2026-12-02",
+                "slug": "ocean",
+                "title": "Les animaux de l'océan pour enfants 🐳 Baleine, poulpe + QUIZ | MiniWonder",
+                "youtube_id": "Um1pFxkWnf4",
+                "script": "generator/ep07_ocean.py",
+                "playlist": "animaux",
+                "format": "exploration",
+                "duration_s": 432
+            },
+            {
+                "date": "2026-12-02",
+                "slug": "lune",
+                "title": "La Lune pour enfants 🌙 Phases, cratères, marées + QUIZ | MiniWonder",
+                "youtube_id": "-WVpVRciNoU",
+                "script": "generator/ep08_lune.py",
+                "playlist": "espace",
+                "format": "pourquoi",
+                "duration_s": 412
+            },
+            {
+                "date": "2026-12-03",
+                "slug": "plante",
+                "title": "Comment pousse une plante ? 🌱 3 expériences pour enfants + QUIZ | MiniWonder",
+                "youtube_id": "eePJcO2NFYE",
+                "script": "generator/ep09_plante.py",
+                "playlist": "nature",
+                "format": "experience",
+                "duration_s": 459
+            },
+            {
+                "date": "2026-12-03",
+                "slug": "squelette",
+                "title": "Le squelette pour enfants 🦴 Os et muscles + QUIZ | MiniWonder",
+                "youtube_id": "V6siaINBLVo",
+                "script": "generator/ep10_squelette.py",
+                "playlist": "corps",
+                "format": "exploration",
+                "duration_s": 483
+            },
+            {
+                "date": "2026-12-04",
+                "slug": "banquise",
+                "title": "Les animaux des pôles pour enfants 🐧 Banquise, ours polaire, manchot | MiniWonder",
+                "youtube_id": "dmApsLmTW_U",
+                "script": "generator/ep11_banquise.py",
+                "format": "aventure",
+                "playlist": "animaux",
+                "duration_s": 480
+            },
+            {
+                "date": "2026-12-04",
+                "slug": "volcans",
+                "title": "Les volcans pour enfants 🌋 Lave, îles, animaux + QUIZ | MiniWonder",
+                "youtube_id": "aexFXrWxKaI",
+                "script": "generator/ep12_volcans.py",
+                "format": "pourquoi",
+                "playlist": "nature",
+                "duration_s": 438
+            },
+            {
+                "date": "2026-12-05",
+                "slug": "foret",
+                "title": "Les animaux de la forêt pour enfants 🦔 Grand QUIZ écureuil, hérisson | MiniWonder",
+                "youtube_id": "dGZ6AG8fS-4",
+                "script": "generator/ep13_foret.py",
+                "format": "grand-quiz",
+                "playlist": "animaux",
+                "duration_s": 442
+            },
+            {
+                "date": "2026-12-05",
+                "slug": "dents",
+                "title": "Les dents pour enfants 🦷 Dents de lait, brossage + QUIZ | MiniWonder",
+                "youtube_id": "804SPssfk0g",
+                "script": "generator/ep14_dents.py",
+                "format": "pourquoi",
+                "playlist": "corps",
+                "duration_s": 422
+            },
+            {
+                "date": "2026-12-06",
+                "slug": "arc-en-ciel",
+                "title": "Comment se forme un arc-en-ciel ? 🌈 Expériences pour enfants + QUIZ | MiniWonder",
+                "youtube_id": "lq9sQFrnmQ0",
+                "script": "generator/ep15_arc_en_ciel.py",
+                "format": "experience",
+                "playlist": "sciences",
+                "duration_s": 480
+            },
+            {
+                "date": "2026-12-06",
+                "slug": "insectes",
+                "title": "Les insectes pour enfants 🐞 Fourmi, coccinelle, luciole + QUIZ | MiniWonder",
+                "youtube_id": "DIZg1uONnZU",
+                "script": "generator/ep16_insectes.py",
+                "format": "exploration",
+                "playlist": "animaux",
+                "duration_s": 444
+            },
+            {
+                "date": "2026-12-07",
+                "slug": "fusees",
+                "title": "Les fusées et les astronautes pour enfants 🚀 Grand QUIZ | MiniWonder",
+                "youtube_id": "9tBduD9LwsQ",
+                "script": "generator/ep17_fusees.py",
+                "format": "grand-quiz",
+                "playlist": "espace",
+                "duration_s": 522
+            },
+            {
+                "date": "2026-12-07",
+                "slug": "animaux-nuit",
+                "title": "Les animaux de la nuit pour enfants 🦉 Chouette, kiwi + QUIZ | MiniWonder",
+                "youtube_id": "kFJQcpDuSac",
+                "script": "generator/ep18_animaux_nuit.py",
+                "format": "pourquoi",
+                "playlist": "animaux",
+                "duration_s": 454
+            },
+            {
+                "date": "2026-12-08",
+                "slug": "son",
+                "title": "Le son pour enfants 👂 Comment on entend ? Expériences + QUIZ | MiniWonder",
+                "youtube_id": "UDqqLbf3Ev4",
+                "script": "generator/ep19_son.py",
+                "format": "experience",
+                "playlist": "sciences",
+                "duration_s": 489
+            },
+            {
+                "date": "2026-12-08",
+                "slug": "metamorphose",
+                "title": "De la chenille au papillon pour enfants 🦋 Métamorphose, têtard + QUIZ | MiniWonder",
+                "youtube_id": "aj-q045Xu0w",
+                "script": "generator/ep20_metamorphose.py",
+                "format": "aventure",
+                "playlist": "animaux",
+                "duration_s": 514
+            },
+            {
+                "date": "2026-12-09",
+                "slug": "meteo",
+                "title": "La météo pour enfants ☀️ Pluie, vent, orage, neige + QUIZ | MiniWonder",
+                "youtube_id": "384pDAfUUas",
+                "script": "generator/ep21_meteo.py",
+                "format": "exploration",
+                "playlist": "espace",
+                "duration_s": 481
+            },
+            {
+                "date": "2026-12-09",
+                "slug": "ferme",
+                "title": "Les animaux de la ferme et leurs petits 🐄 Grand QUIZ pour enfants | MiniWonder",
+                "youtube_id": "2lIMg_IsY9w",
+                "script": "generator/ep22_ferme.py",
+                "format": "grand-quiz",
+                "playlist": "animaux",
+                "duration_s": 503
+            },
+            {
+                "date": "2026-12-10",
+                "slug": "coeur",
+                "title": "Le cœur et le sang pour enfants ❤️ Pourquoi le cœur bat ? + QUIZ | MiniWonder",
+                "youtube_id": "53hp68p8mc8",
+                "script": "generator/ep23_coeur.py",
+                "format": "pourquoi",
+                "playlist": "corps",
+                "duration_s": 448
+            },
+            {
+                "date": "2026-12-10",
+                "slug": "abeilles",
+                "title": "Les abeilles pour enfants 🐝 Ruche, miel, danse + QUIZ | MiniWonder",
+                "youtube_id": "I5oOF5czquQ",
+                "script": "generator/ep24_abeilles.py",
+                "format": "exploration",
+                "playlist": "animaux",
+                "duration_s": 485
+            },
+            {
+                "date": "2026-12-11",
+                "slug": "glace-vapeur",
+                "title": "L'eau pour enfants 💧 Glace, liquide, vapeur + 3 expériences | MiniWonder",
+                "youtube_id": "fFUxreIhCeM",
+                "script": "generator/ep25_glace_vapeur.py",
+                "format": "experience",
+                "playlist": "sciences",
+                "duration_s": 506
+            }
+        ],
+        "shorts": [
+            {
+                "date": "2026-11-26",
+                "slug": "girafe",
+                "title": "3 faits incroyables sur la girafe",
+                "youtube_id": "DQVnjFHoctE",
+                "script": "generator/short_girafe.py",
+                "playlist": "animaux",
+                "format": "3-faits"
+            },
+            {
+                "date": "2026-11-27",
+                "slug": "nuages",
+                "title": "Vrai ou faux : les nuages ☁️ #Shorts",
+                "youtube_id": "ZieqcJQCziI",
+                "script": "generator/short_nuages.py",
+                "playlist": "espace",
+                "format": "vrai-ou-faux",
+                "duration_s": 54
+            },
+            {
+                "date": "2026-11-30",
+                "slug": "elephant",
+                "title": "3 faits incroyables sur l'éléphant 🐘 #Shorts",
+                "youtube_id": "f0bMf2DNVvo",
+                "script": "generator/short_elephant.py",
+                "playlist": "animaux",
+                "format": "3-faits",
+                "duration_s": 52
+            },
+            {
+                "date": "2026-12-01",
+                "slug": "soleil",
+                "title": "Quiz éclair : le Soleil ☀️ #Shorts",
+                "youtube_id": "Za1Pf5R8G_Y",
+                "script": "generator/short_soleil.py",
+                "playlist": "espace",
+                "format": "quiz-eclair",
+                "duration_s": 55
+            },
+            {
+                "date": "2026-12-02",
+                "slug": "pieuvre",
+                "title": "3 faits incroyables sur la pieuvre 🐙 #Shorts",
+                "youtube_id": "9fr7uuqlty0",
+                "script": "generator/short_pieuvre.py",
+                "playlist": "animaux",
+                "format": "3-faits",
+                "duration_s": 50
+            },
+            {
+                "date": "2026-12-03",
+                "slug": "graine",
+                "title": "Quiz éclair : les graines 🌱 #Shorts",
+                "youtube_id": "hId7ogZcDPY",
+                "script": "generator/short_graine.py",
+                "playlist": "nature",
+                "format": "quiz-eclair",
+                "duration_s": 52
+            },
+            {
+                "date": "2026-12-04",
+                "slug": "manchot",
+                "title": "Devinette : qui suis-je ? Le manchot 🐧 #Shorts",
+                "youtube_id": "G1uy3ObeBns",
+                "script": "generator/short_manchot.py",
+                "playlist": "animaux",
+                "format": "devinette",
+                "duration_s": 52
+            },
+            {
+                "date": "2026-12-07",
+                "slug": "lune",
+                "title": "3 faits incroyables sur la Lune 🌙 #Shorts",
+                "youtube_id": "lR6-dSOE3hc",
+                "script": "generator/short_lune.py",
+                "playlist": "espace",
+                "format": "3-faits",
+                "duration_s": 51
+            },
+            {
+                "date": "2026-12-08",
+                "slug": "dinosaure",
+                "title": "Vrai ou faux : le tyrannosaure 🦖 #Shorts",
+                "youtube_id": "33TBJ16RaXc",
+                "script": "generator/short_dinosaure.py",
+                "playlist": "animaux",
+                "format": "vrai-ou-faux",
+                "duration_s": 55
+            },
+            {
+                "date": "2026-12-09",
+                "slug": "dents",
+                "title": "3 faits incroyables sur tes dents 🦷 #Shorts",
+                "youtube_id": "SjSxuLtMFUM",
+                "script": "generator/short_dents.py",
+                "playlist": "corps",
+                "format": "3-faits",
+                "duration_s": 55
+            },
+            {
+                "date": "2026-12-10",
+                "slug": "papillon",
+                "title": "Vrai ou faux : le papillon 🦋 #Shorts",
+                "youtube_id": "HKQuH3CB-kc",
+                "script": "generator/short_papillon.py",
+                "playlist": "animaux",
+                "format": "vrai-ou-faux",
+                "duration_s": 54
+            }
+        ]
     },
-    "espace": {
-      "id": "PLBZNhXEtyKH8",
-      "title": "L'espace et le ciel 🚀 | MiniWonder"
+    "ideas": {
+        "videos": [
+            {
+                "slug": "animaux-records",
+                "title": "Les records des animaux : le plus grand, le plus rapide, le plus fort",
+                "playlist": "animaux",
+                "format": "grand-quiz"
+            },
+            {
+                "slug": "recyclage",
+                "title": "Le recyclage : trier pour la planète",
+                "playlist": "nature",
+                "format": "aventure"
+            },
+            {
+                "slug": "oiseaux",
+                "title": "Les oiseaux et leurs nids",
+                "playlist": "animaux",
+                "format": "pourquoi"
+            },
+            {
+                "slug": "etoiles",
+                "title": "Les étoiles et les constellations",
+                "playlist": "espace",
+                "format": "exploration"
+            },
+            {
+                "slug": "reptiles-prehistoriques",
+                "title": "Les géants des mers et du ciel au temps des dinosaures",
+                "playlist": "animaux",
+                "format": "grand-quiz"
+            },
+            {
+                "slug": "digestion",
+                "title": "Le voyage de la nourriture dans le corps",
+                "playlist": "corps",
+                "format": "aventure"
+            },
+            {
+                "slug": "jungle",
+                "title": "Les animaux de la forêt tropicale",
+                "playlist": "animaux",
+                "format": "pourquoi"
+            },
+            {
+                "slug": "flotte-coule",
+                "title": "Qu'est-ce qui flotte et qu'est-ce qui coule ?",
+                "playlist": "sciences",
+                "format": "experience"
+            },
+            {
+                "slug": "desert",
+                "title": "Les animaux du désert",
+                "playlist": "animaux",
+                "format": "exploration"
+            },
+            {
+                "slug": "continents",
+                "title": "Les continents et les océans du monde",
+                "playlist": "nature",
+                "format": "grand-quiz"
+            },
+            {
+                "slug": "sommeil",
+                "title": "Pourquoi on dort ?",
+                "playlist": "corps",
+                "format": "pourquoi"
+            },
+            {
+                "slug": "saisons",
+                "title": "Les quatre saisons",
+                "playlist": "nature",
+                "format": "aventure"
+            },
+            {
+                "slug": "ciel-bleu",
+                "title": "Pourquoi le ciel est bleu ? Les grandes questions du ciel",
+                "playlist": "espace",
+                "format": "pourquoi"
+            },
+            {
+                "slug": "quiz-corps",
+                "title": "Le grand quiz du corps humain",
+                "playlist": "corps",
+                "format": "grand-quiz"
+            },
+            {
+                "slug": "riviere",
+                "title": "La rivière : de la source à la mer",
+                "playlist": "nature",
+                "format": "aventure"
+            },
+            {
+                "slug": "ombres-lumiere",
+                "title": "La lumière et les ombres : expériences",
+                "playlist": "sciences",
+                "format": "experience"
+            },
+            {
+                "slug": "animaux-bebes-sauvages",
+                "title": "Les bébés des animaux sauvages",
+                "playlist": "animaux",
+                "format": "pourquoi"
+            },
+            {
+                "slug": "muscles",
+                "title": "Les muscles : comment on bouge ?",
+                "playlist": "corps",
+                "format": "exploration"
+            },
+            {
+                "slug": "fourmis",
+                "title": "La vie secrète des fourmis",
+                "playlist": "animaux",
+                "format": "aventure"
+            }
+        ],
+        "shorts": [
+            {
+                "slug": "lion",
+                "title": "3 faits incroyables sur le lion",
+                "format": "vrai-ou-faux",
+                "playlist": "animaux"
+            },
+            {
+                "slug": "arc-en-ciel",
+                "title": "3 faits sur l'arc-en-ciel",
+                "format": "3-faits",
+                "playlist": "nature"
+            },
+            {
+                "slug": "zebre",
+                "title": "3 faits incroyables sur le zèbre",
+                "format": "devinette",
+                "playlist": "animaux"
+            },
+            {
+                "slug": "volcan",
+                "title": "3 faits sur les volcans",
+                "format": "quiz-eclair",
+                "playlist": "nature"
+            },
+            {
+                "slug": "escargot",
+                "title": "3 faits sur l'escargot",
+                "format": "3-faits",
+                "playlist": "animaux"
+            },
+            {
+                "slug": "coeur",
+                "title": "3 faits sur ton cœur",
+                "format": "devinette",
+                "playlist": "corps"
+            },
+            {
+                "slug": "hibou",
+                "title": "3 faits sur le hibou",
+                "format": "3-faits",
+                "playlist": "animaux"
+            },
+            {
+                "slug": "dauphin",
+                "title": "3 faits sur le dauphin",
+                "format": "vrai-ou-faux",
+                "playlist": "animaux"
+            },
+            {
+                "slug": "fourmi",
+                "title": "3 faits sur la fourmi",
+                "format": "3-faits",
+                "playlist": "animaux"
+            },
+            {
+                "slug": "panda",
+                "title": "3 faits sur le panda géant",
+                "format": "3-faits",
+                "playlist": "animaux"
+            },
+            {
+                "slug": "tortue",
+                "title": "3 faits sur la tortue",
+                "format": "devinette",
+                "playlist": "animaux"
+            },
+            {
+                "slug": "requin",
+                "title": "3 faits sur le requin-baleine",
+                "format": "quiz-eclair",
+                "playlist": "animaux"
+            },
+            {
+                "slug": "kangourou",
+                "title": "3 faits sur le kangourou",
+                "format": "vrai-ou-faux",
+                "playlist": "animaux"
+            },
+            {
+                "slug": "chameau",
+                "title": "3 faits sur le chameau",
+                "format": "devinette",
+                "playlist": "animaux"
+            },
+            {
+                "slug": "abeille",
+                "title": "3 faits sur l'abeille",
+                "format": "quiz-eclair",
+                "playlist": "animaux"
+            }
+        ]
     },
-    "corps": {
-      "id": "PLOJspRdS19bM",
-      "title": "Le corps humain 🫀 | MiniWonder"
+    "playlists": {
+        "animaux": {
+            "id": "PLKqh4aZqSKUQ",
+            "title": "Les animaux pour enfants 🦁 | MiniWonder"
+        },
+        "espace": {
+            "id": "PLBZNhXEtyKH8",
+            "title": "L'espace et le ciel 🚀 | MiniWonder"
+        },
+        "corps": {
+            "id": "PLOJspRdS19bM",
+            "title": "Le corps humain 🫀 | MiniWonder"
+        },
+        "nature": {
+            "id": "PLRM673tmqi28",
+            "title": "La nature et la planète 🌍 | MiniWonder"
+        },
+        "sciences": {
+            "id": "PLJd2JELekFgE",
+            "title": "Sciences et expériences 🔬 | MiniWonder"
+        },
+        "shorts": {
+            "id": "PLLy1uWCsVkio",
+            "title": "3 faits incroyables ⚡ Shorts | MiniWonder"
+        }
     },
-    "nature": {
-      "id": "PLRM673tmqi28",
-      "title": "La nature et la planète 🌍 | MiniWonder"
-    },
-    "sciences": {
-      "id": "PLJd2JELekFgE",
-      "title": "Sciences et expériences 🔬 | MiniWonder"
-    },
-    "shorts": {
-      "id": "PLLy1uWCsVkio",
-      "title": "3 faits incroyables ⚡ Shorts | MiniWonder"
+    "characters": {
+        "lion": "Léo le lion (voix grave)",
+        "elephant": "Ella l'éléphante (voix douce)",
+        "goutte": "Plic la goutte d'eau (voix (0.97, 1.22), art.drop)",
+        "nuage": "Cumulo le nuage, blanc ou gris (voix (1.1, 0.96), ep02_eau.cumulo(blink, mouth, grey, size))",
+        "poisson": "Bulle le poisson (voix aiguë)",
+        "plante": "Pousse la plante, jeune haricot dans un pot en terre cuite, visage sur le pot (voix aiguë)",
+        "soleil": "Sol le Soleil (voix grave)",
+        "mercure": "Mirko, la planète Mercure (voix très aiguë)",
+        "venus": "Vénia, la planète Vénus (voix douce)",
+        "terre": "Terra, la planète Terre (voix moyenne)",
+        "lune": "Lunette la Lune (voix aiguë)",
+        "mars": "Marcel, la planète Mars (voix (1.0, 0.95))",
+        "jupiter": "Jupi, la planète Jupiter (voix grave)",
+        "saturne": "Satine, la planète Saturne (voix douce)",
+        "uranus": "Ulysse, la planète Uranus (voix aiguë)",
+        "neptune": "Nep, la planète Neptune (voix (1.0, 1.15))",
+        "tyrannosaure": "Titus le tyrannosaure (voix grave, gentil)",
+        "diplodocus": "Dina la diplodocus (voix douce)",
+        "triceratops": "Tricot le tricératops (voix moyenne)",
+        "stegosaure": "Stella la stégosaure (voix (1.04, 1.16))",
+        "pteranodon": "Ptéro le ptéranodon (voix aiguë)",
+        "bebe-dinosaure": "Coquille le bébé dinosaure dans son œuf (voix (0.95, 1.38))",
+        "poussin": "Piou le poussin (voix (0.92, 1.45))",
+        "aigle": "Plume l'aigle (voix (1.06, 0.95))",
+        "chouette": "Chouquette la chouette (voix douce)",
+        "chien": "Truffe le chien (voix (1.02, 1.05))",
+        "papillon": "Azur le papillon (voix très aiguë)",
+        "chat": "Moustache le chat (voix (1.0, 1.18))",
+        "aimant": "Aimé l'aimant en fer à cheval (voix moyenne)",
+        "souris": "Bricole la souris scientifique (voix aiguë)",
+        "tortue-de-mer": "Nacre la tortue de mer (voix lente)",
+        "rouge-gorge": "Pipo le rouge-gorge (voix (0.95, 1.32))",
+        "dauphin": "Fifou le dauphin (voix (0.98, 1.2))",
+        "poulpe": "Octave le poulpe (voix moyenne, change de couleur)",
+        "hippocampe": "Hippolyte l'hippocampe (voix très aiguë)",
+        "etoile-de-mer": "Astrée l'étoile de mer, cousine de Mini (voix douce)",
+        "baleine-bleue": "Bleuette la baleine bleue (voix grave)",
+        "lapin": "Pompon le lapin (voix (0.93, 1.3), habite un terrier, peut porter un casque d'astronaute ; astronaute dans ep17 et short_lune)",
+        "crabe": "Crabouille le crabe (voix (1.02, 1.08))",
+        "ver-de-terre": "Gigi le ver de terre, yeux toujours fermés, chapeau feuille morte (voix (1.12, 1.02))",
+        "abeille": "Zézette l'abeille, ouvrière butineuse (voix très aiguë, ep09_plante.abeille)",
+        "tournesol": "Tourni le tournesol (voix moyenne)",
+        "os": "Osselet le petit os, os blanc avec bras et baskets rouges (voix (1.0, 1.15))",
+        "girafe": "Zaza la girafe (voix (1.04, 1.04), art.giraffe)",
+        "kangourou": "Hopla le kangourou (voix (0.98, 1.12))",
+        "coccinelle": "Coxi la coccinelle, carapace rouge à sept points (voix (0.9, 1.42))",
+        "flocon": "Flocon le flocon de neige, six branches, compagnon de voyage (voix (0.95, 1.3))",
+        "ours-polaire": "Polo l'ours polaire (voix grave)",
+        "renard-polaire": "Frimousse le renard polaire, blanc l'hiver, brun l'été (voix (1.0, 1.16))",
+        "morse": "Bigoudi le morse, grosse moustache et défenses (voix (1.12, 0.9))",
+        "manchot-empereur": "Pingo le manchot empereur, papa de Duvet (voix moyenne)",
+        "poussin-manchot": "Duvet le poussin de manchot empereur, gris et duveteux (voix très aiguë)",
+        "volcan": "Braise le petit volcan, cône brun, cratère orange, deux coulées de lave en mèches (voix (1.06, 0.92))",
+        "iguane-marin": "Galapa l'iguane marin des Galápagos, gris foncé à taches vertes, sel blanc sur la tête, éternue (voix (1.03, 1.06))",
+        "macaque": "Kiko le macaque du Japon, frimousse rouge, aime les bains chauds (voix (0.97, 1.2))",
+        "maleo": "Malou le maléo, plumes noires, ventre rose, casque noir (voix (1.0, 1.14))",
+        "ecureuil": "Caramel l'écureuil roux, assis avec sa noisette (voix (0.97, 1.2), ep13_foret.ecureuil)",
+        "herisson": "Piquou le hérisson (voix aiguë)",
+        "pic-epeiche": "Toc le pic épeiche, noir et blanc, tache rouge (voix (1.0, 1.14))",
+        "cerf": "Cerfeuil le cerf, bois beiges (voix grave)",
+        "renardeau": "Flamme le renardeau roux (voix (1.0, 1.16))",
+        "marcassin": "Pyjama le marcassin rayé (voix (0.95, 1.3))",
+        "blaireau": "Balthazar le blaireau, masque noir et blanc (voix (1.08, 0.95))",
+        "chauve-souris": "Zigzag la chauve-souris, ailes mauves (voix très aiguë)",
+        "dent": "Croquette la dent de lait, nœud rose (voix (0.97, 1.24))",
+        "castor": "Copeau le castor, dents orange (voix (1.0, 1.1))",
+        "crocodile": "Gaston le crocodile, vert pomme, très souriant (voix (1.08, 0.9))",
+        "escargot": "Lento l'escargot, coquille violette et jaune (voix lent)",
+        "narval": "Nouki le narval, licorne des mers (voix (0.98, 1.16))",
+        "paon": "Paolo le paon, bleu, roue verte à ocelles, aigrette (voix (1.05, 0.97))",
+        "cameleon": "Iris le caméléon, change de couleur (vert, turquoise, orange, brun), queue en spirale (voix douce)",
+        "fourmi": "Mirette la fourmi, rousse, de profil, peut porter une feuille (voix (0.95, 1.3))",
+        "chenille": "Gourmandine la chenille, segments verts à pois, très gourmande (voix (1.02, 1.16)) ; devient « Gourmandine le papillon » dans ep20 : ailes orange et jaunes à pois verts, corps vert, antennes à boules orange (ep20_metamorphose.gpapillon, paramètre wing pour les ailes froissées)",
+        "luciole": "Lumi la luciole, corps brun, bouclier orange, ventre lumineux qui clignote (voix (0.97, 1.22))",
+        "grillon": "Grillou le grillon, brun, de profil, chante avec ses ailes, tympans jaunes sur les pattes avant (voix (1.0, 1.1))",
+        "bousier": "Bouboule le bousier, scarabée bleu nuit, roule sa boule, se guide avec la Voie lactée (voix (1.08, 0.93))",
+        "fusee": "Fusette la fusée, blanche, nez rouge, hublot bleu, peut décoller avec flamme (voix (1.02, 1.12), ep17_fusees.fusette)",
+        "mouche-du-vinaigre": "Mouchette la mouche du vinaigre, dorée, grands yeux rouges (voix très aiguë, ep17_fusees.mouchette)",
+        "tardigrade": "Tardi le tardigrade, ourson d'eau rose beige, huit pattes à griffes (voix (1.0, 1.28), ep17_fusees.tardigrade)",
+        "tarsier": "Zyeux le tarsier, brun clair, yeux immenses ambrés, grandes oreilles roses, queue fine à pompon (voix (0.96, 1.3), ep18_animaux_nuit.tarsier)",
+        "kiwi": "Kiri le kiwi, boule de plumes brunes, long bec pâle avec narines au bout (voix (1.02, 1.08), ep18_animaux_nuit.kiwi)",
+        "fennec": "Sablo le fennec, couleur sable, oreilles géantes roses dedans, queue touffue au bout noir (voix (0.98, 1.2), ep19_son.fennec)",
+        "grenouille": "Croâline la grenouille, verte, assise, grands yeux sur le dessus de la tête (voix (1.06, 0.97), ep20_metamorphose.grenouille)",
+        "tetard": "Têtou le têtard, brun olive, grande queue, peut avoir ses pattes arrière (voix (0.96, 1.32), ep20_metamorphose.tetard, paramètre legs)",
+        "albatros": "Alba l'albatros hurleur, blanche, ailes grises ouvertes, bec rose à pointe jaune (voix (1.04, 1.06), ep21_meteo.alba)",
+        "marmotte": "Roupille la marmotte, brune, toujours ensommeillée, bonnet de nuit bleu (voix (1.22, 0.98), ep21_meteo.marmotte)",
+        "vache": "Marguerite la vache, blanche à taches noires, cornes, cloche jaune (voix (1.1, 0.9), ep22_ferme.vache)",
+        "veau": "Praline le veau (voix (0.96, 1.26), ep22_ferme.vache(baby=True))",
+        "truie": "Patouille la truie, rose (voix (1.06, 1.0), ep22_ferme.cochon, paramètre mud)",
+        "porcelet": "Gadoue le porcelet (voix très aiguë, ep22_ferme.cochon(baby=True))",
+        "brebis": "Frisette la brebis, laine frisée crème (voix douce, ep22_ferme.mouton, paramètre shorn)",
+        "agneau": "Bouclette l'agneau (voix (0.94, 1.34), ep22_ferme.mouton(baby=True))",
+        "chien-de-berger": "Truffe le chien est aussi chien de berger (ep22)",
+        "jument": "Comète la jument, baie, étoile blanche sur le front (voix (1.06, 0.98), ep22_ferme.cheval)",
+        "poulain": "Galopin le poulain (voix (0.97, 1.22), ep22_ferme.cheval(baby=True))",
+        "chevre": "Cabriole la chèvre, blanche, cornes, barbiche, pupilles rectangulaires (voix (1.0, 1.12), ep22_ferme.chevre)",
+        "chevreau": "Grignote le chevreau, caramel tacheté (voix (0.93, 1.36), ep22_ferme.chevre(baby=True))",
+        "cane": "Barbotine la cane, blanche, bec orange (voix (1.03, 1.08), ep22_ferme.cane)",
+        "caneton": "Plouf le caneton, jaune (voix très aiguë, ep22_ferme.cane(baby=True))",
+        "ane": "Caboche l'âne, gris, très grandes oreilles (voix (1.12, 0.88), ep22_ferme.ane)",
+        "anon": "Pistache l'ânon (voix (0.96, 1.28), ep22_ferme.ane(baby=True))",
+        "poule": "Cocotte la poule rousse, crête rouge, maman de Piou (voix (1.04, 1.06), ep22_ferme.poule ; ep22_ferme.piou_oeuf = Piou dans son œuf)",
+        "coeur": "Boumi le cœur, cœur rouge framboise, bandeau jaune, baskets blanches (voix (1.0, 1.14), ep23_coeur.boumi, paramètre pulse)",
+        "globule-rouge": "Rubis le globule rouge, porte une bulle O2 (voix (0.96, 1.24), ep23_coeur.rubis)",
+        "globule-blanc": "Blanco le globule blanc, boule lilas pâle, badge bouclier, gardien contre les microbes (voix (1.06, 0.98), ep23_coeur.blanco)",
+        "colibri": "Zéphyr le colibri, vert brillant, gorge rose, long bec (voix (0.9, 1.42), ep23_coeur.colibri, paramètre wing 0/1)",
+        "reine-abeille": "Mellie la reine des abeilles, long abdomen, petite couronne (voix douce, ep24_abeilles.reine)",
+        "faux-bourdon": "Balthazar le faux-bourdon, énormes yeux, ne pique pas (voix (1.08, 0.94), ep24_abeilles.faux_bourdon)",
+        "bourdon": "Pelote le bourdon, rond et poilu, bout blanc (voix (1.1, 0.9), ep24_abeilles.bourdon)",
+        "pomme": "Croquine la pomme, rouge avec une feuille (voix (0.98, 1.22), ep24_abeilles.pomme)",
+        "glacon": "Givrette le glaçon, cube de glace bleu clair, petits bras, givre sur le dessus (voix (0.94, 1.3), ep25_glace_vapeur.givrette)"
     }
-  },
-  "characters": {
-    "lion": "Léo le lion (voix grave)",
-    "elephant": "Ella l'éléphante (voix douce)",
-    "goutte": "Plic la goutte d'eau (voix (0.97, 1.22), art.drop)",
-    "nuage": "Cumulo le nuage, blanc ou gris (voix (1.1, 0.96), ep02_eau.cumulo(blink, mouth, grey, size))",
-    "poisson": "Bulle le poisson (voix aiguë)",
-    "plante": "Pousse la plante, jeune haricot dans un pot en terre cuite, visage sur le pot (voix aiguë)",
-    "soleil": "Sol le Soleil (voix grave)",
-    "mercure": "Mirko, la planète Mercure (voix très aiguë)",
-    "venus": "Vénia, la planète Vénus (voix douce)",
-    "terre": "Terra, la planète Terre (voix moyenne)",
-    "lune": "Lunette la Lune (voix aiguë)",
-    "mars": "Marcel, la planète Mars (voix (1.0, 0.95))",
-    "jupiter": "Jupi, la planète Jupiter (voix grave)",
-    "saturne": "Satine, la planète Saturne (voix douce)",
-    "uranus": "Ulysse, la planète Uranus (voix aiguë)",
-    "neptune": "Nep, la planète Neptune (voix (1.0, 1.15))",
-    "tyrannosaure": "Titus le tyrannosaure (voix grave, gentil)",
-    "diplodocus": "Dina la diplodocus (voix douce)",
-    "triceratops": "Tricot le tricératops (voix moyenne)",
-    "stegosaure": "Stella la stégosaure (voix (1.04, 1.16))",
-    "pteranodon": "Ptéro le ptéranodon (voix aiguë)",
-    "bebe-dinosaure": "Coquille le bébé dinosaure dans son œuf (voix (0.95, 1.38))",
-    "poussin": "Piou le poussin (voix (0.92, 1.45))",
-    "aigle": "Plume l'aigle (voix (1.06, 0.95))",
-    "chouette": "Chouquette la chouette (voix douce)",
-    "chien": "Truffe le chien (voix (1.02, 1.05))",
-    "papillon": "Azur le papillon (voix très aiguë)",
-    "chat": "Moustache le chat (voix (1.0, 1.18))",
-    "aimant": "Aimé l'aimant en fer à cheval (voix moyenne)",
-    "souris": "Bricole la souris scientifique (voix aiguë)",
-    "tortue-de-mer": "Nacre la tortue de mer (voix lente)",
-    "rouge-gorge": "Pipo le rouge-gorge (voix (0.95, 1.32))",
-    "dauphin": "Fifou le dauphin (voix (0.98, 1.2))",
-    "poulpe": "Octave le poulpe (voix moyenne, change de couleur)",
-    "hippocampe": "Hippolyte l'hippocampe (voix très aiguë)",
-    "etoile-de-mer": "Astrée l'étoile de mer, cousine de Mini (voix douce)",
-    "baleine-bleue": "Bleuette la baleine bleue (voix grave)",
-    "lapin": "Pompon le lapin (voix (0.93, 1.3), habite un terrier, peut porter un casque d'astronaute ; astronaute dans ep17 et short_lune)",
-    "crabe": "Crabouille le crabe (voix (1.02, 1.08))",
-    "ver-de-terre": "Gigi le ver de terre, yeux toujours fermés, chapeau feuille morte (voix (1.12, 1.02))",
-    "abeille": "Zézette l'abeille, ouvrière butineuse (voix très aiguë, ep09_plante.abeille)",
-    "tournesol": "Tourni le tournesol (voix moyenne)",
-    "os": "Osselet le petit os, os blanc avec bras et baskets rouges (voix (1.0, 1.15))",
-    "girafe": "Zaza la girafe (voix (1.04, 1.04), art.giraffe)",
-    "kangourou": "Hopla le kangourou (voix (0.98, 1.12))",
-    "coccinelle": "Coxi la coccinelle, carapace rouge à sept points (voix (0.9, 1.42))",
-    "flocon": "Flocon le flocon de neige, six branches, compagnon de voyage (voix (0.95, 1.3))",
-    "ours-polaire": "Polo l'ours polaire (voix grave)",
-    "renard-polaire": "Frimousse le renard polaire, blanc l'hiver, brun l'été (voix (1.0, 1.16))",
-    "morse": "Bigoudi le morse, grosse moustache et défenses (voix (1.12, 0.9))",
-    "manchot-empereur": "Pingo le manchot empereur, papa de Duvet (voix moyenne)",
-    "poussin-manchot": "Duvet le poussin de manchot empereur, gris et duveteux (voix très aiguë)",
-    "volcan": "Braise le petit volcan, cône brun, cratère orange, deux coulées de lave en mèches (voix (1.06, 0.92))",
-    "iguane-marin": "Galapa l'iguane marin des Galápagos, gris foncé à taches vertes, sel blanc sur la tête, éternue (voix (1.03, 1.06))",
-    "macaque": "Kiko le macaque du Japon, frimousse rouge, aime les bains chauds (voix (0.97, 1.2))",
-    "maleo": "Malou le maléo, plumes noires, ventre rose, casque noir (voix (1.0, 1.14))",
-    "ecureuil": "Caramel l'écureuil roux, assis avec sa noisette (voix (0.97, 1.2), ep13_foret.ecureuil)",
-    "herisson": "Piquou le hérisson (voix aiguë)",
-    "pic-epeiche": "Toc le pic épeiche, noir et blanc, tache rouge (voix (1.0, 1.14))",
-    "cerf": "Cerfeuil le cerf, bois beiges (voix grave)",
-    "renardeau": "Flamme le renardeau roux (voix (1.0, 1.16))",
-    "marcassin": "Pyjama le marcassin rayé (voix (0.95, 1.3))",
-    "blaireau": "Balthazar le blaireau, masque noir et blanc (voix (1.08, 0.95))",
-    "chauve-souris": "Zigzag la chauve-souris, ailes mauves (voix très aiguë)",
-    "dent": "Croquette la dent de lait, nœud rose (voix (0.97, 1.24))",
-    "castor": "Copeau le castor, dents orange (voix (1.0, 1.1))",
-    "crocodile": "Gaston le crocodile, vert pomme, très souriant (voix (1.08, 0.9))",
-    "escargot": "Lento l'escargot, coquille violette et jaune (voix lent)",
-    "narval": "Nouki le narval, licorne des mers (voix (0.98, 1.16))",
-    "paon": "Paolo le paon, bleu, roue verte à ocelles, aigrette (voix (1.05, 0.97))",
-    "cameleon": "Iris le caméléon, change de couleur (vert, turquoise, orange, brun), queue en spirale (voix douce)",
-    "fourmi": "Mirette la fourmi, rousse, de profil, peut porter une feuille (voix (0.95, 1.3))",
-    "chenille": "Gourmandine la chenille, segments verts à pois, très gourmande (voix (1.02, 1.16)) ; devient « Gourmandine le papillon » dans ep20 : ailes orange et jaunes à pois verts, corps vert, antennes à boules orange (ep20_metamorphose.gpapillon, paramètre wing pour les ailes froissées)",
-    "luciole": "Lumi la luciole, corps brun, bouclier orange, ventre lumineux qui clignote (voix (0.97, 1.22))",
-    "grillon": "Grillou le grillon, brun, de profil, chante avec ses ailes, tympans jaunes sur les pattes avant (voix (1.0, 1.1))",
-    "bousier": "Bouboule le bousier, scarabée bleu nuit, roule sa boule, se guide avec la Voie lactée (voix (1.08, 0.93))",
-    "fusee": "Fusette la fusée, blanche, nez rouge, hublot bleu, peut décoller avec flamme (voix (1.02, 1.12), ep17_fusees.fusette)",
-    "mouche-du-vinaigre": "Mouchette la mouche du vinaigre, dorée, grands yeux rouges (voix très aiguë, ep17_fusees.mouchette)",
-    "tardigrade": "Tardi le tardigrade, ourson d'eau rose beige, huit pattes à griffes (voix (1.0, 1.28), ep17_fusees.tardigrade)",
-    "tarsier": "Zyeux le tarsier, brun clair, yeux immenses ambrés, grandes oreilles roses, queue fine à pompon (voix (0.96, 1.3), ep18_animaux_nuit.tarsier)",
-    "kiwi": "Kiri le kiwi, boule de plumes brunes, long bec pâle avec narines au bout (voix (1.02, 1.08), ep18_animaux_nuit.kiwi)",
-    "fennec": "Sablo le fennec, couleur sable, oreilles géantes roses dedans, queue touffue au bout noir (voix (0.98, 1.2), ep19_son.fennec)",
-    "grenouille": "Croâline la grenouille, verte, assise, grands yeux sur le dessus de la tête (voix (1.06, 0.97), ep20_metamorphose.grenouille)",
-    "tetard": "Têtou le têtard, brun olive, grande queue, peut avoir ses pattes arrière (voix (0.96, 1.32), ep20_metamorphose.tetard, paramètre legs)",
-    "albatros": "Alba l'albatros hurleur, blanche, ailes grises ouvertes, bec rose à pointe jaune (voix (1.04, 1.06), ep21_meteo.alba)",
-    "marmotte": "Roupille la marmotte, brune, toujours ensommeillée, bonnet de nuit bleu (voix (1.22, 0.98), ep21_meteo.marmotte)",
-    "vache": "Marguerite la vache, blanche à taches noires, cornes, cloche jaune (voix (1.1, 0.9), ep22_ferme.vache)",
-    "veau": "Praline le veau (voix (0.96, 1.26), ep22_ferme.vache(baby=True))",
-    "truie": "Patouille la truie, rose (voix (1.06, 1.0), ep22_ferme.cochon, paramètre mud)",
-    "porcelet": "Gadoue le porcelet (voix très aiguë, ep22_ferme.cochon(baby=True))",
-    "brebis": "Frisette la brebis, laine frisée crème (voix douce, ep22_ferme.mouton, paramètre shorn)",
-    "agneau": "Bouclette l'agneau (voix (0.94, 1.34), ep22_ferme.mouton(baby=True))",
-    "chien-de-berger": "Truffe le chien est aussi chien de berger (ep22)",
-    "jument": "Comète la jument, baie, étoile blanche sur le front (voix (1.06, 0.98), ep22_ferme.cheval)",
-    "poulain": "Galopin le poulain (voix (0.97, 1.22), ep22_ferme.cheval(baby=True))",
-    "chevre": "Cabriole la chèvre, blanche, cornes, barbiche, pupilles rectangulaires (voix (1.0, 1.12), ep22_ferme.chevre)",
-    "chevreau": "Grignote le chevreau, caramel tacheté (voix (0.93, 1.36), ep22_ferme.chevre(baby=True))",
-    "cane": "Barbotine la cane, blanche, bec orange (voix (1.03, 1.08), ep22_ferme.cane)",
-    "caneton": "Plouf le caneton, jaune (voix très aiguë, ep22_ferme.cane(baby=True))",
-    "ane": "Caboche l'âne, gris, très grandes oreilles (voix (1.12, 0.88), ep22_ferme.ane)",
-    "anon": "Pistache l'ânon (voix (0.96, 1.28), ep22_ferme.ane(baby=True))",
-    "poule": "Cocotte la poule rousse, crête rouge, maman de Piou (voix (1.04, 1.06), ep22_ferme.poule ; ep22_ferme.piou_oeuf = Piou dans son œuf)",
-    "coeur": "Boumi le cœur, cœur rouge framboise, bandeau jaune, baskets blanches (voix (1.0, 1.14), ep23_coeur.boumi, paramètre pulse)",
-    "globule-rouge": "Rubis le globule rouge, porte une bulle O2 (voix (0.96, 1.24), ep23_coeur.rubis)",
-    "globule-blanc": "Blanco le globule blanc, boule lilas pâle, badge bouclier, gardien contre les microbes (voix (1.06, 0.98), ep23_coeur.blanco)",
-    "colibri": "Zéphyr le colibri, vert brillant, gorge rose, long bec (voix (0.9, 1.42), ep23_coeur.colibri, paramètre wing 0/1)",
-    "reine-abeille": "Mellie la reine des abeilles, long abdomen, petite couronne (voix douce, ep24_abeilles.reine)",
-    "faux-bourdon": "Balthazar le faux-bourdon, énormes yeux, ne pique pas (voix (1.08, 0.94), ep24_abeilles.faux_bourdon)",
-    "bourdon": "Pelote le bourdon, rond et poilu, bout blanc (voix (1.1, 0.9), ep24_abeilles.bourdon)",
-    "pomme": "Croquine la pomme, rouge avec une feuille (voix (0.98, 1.22), ep24_abeilles.pomme)"
-  }
 }
