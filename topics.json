@@ -361,6 +361,16 @@
         "playlist": "animaux",
         "format": "vrai-ou-faux",
         "duration_s": 54
+      },
+      {
+        "date": "2026-12-11",
+        "slug": "coeur",
+        "title": "Devinette : qui suis-je ? Le cœur ❤️ #Shorts",
+        "youtube_id": "TBDF0MDlGWA",
+        "script": "generator/short_coeur.py",
+        "playlist": "corps",
+        "format": "devinette",
+        "duration_s": 51
       }
     ]
   },
@@ -511,12 +521,6 @@
         "title": "3 faits sur l'escargot",
         "format": "3-faits",
         "playlist": "animaux"
-      },
-      {
-        "slug": "coeur",
-        "title": "3 faits sur ton cœur",
-        "format": "devinette",
-        "playlist": "corps"
       },
       {
         "slug": "hibou",
