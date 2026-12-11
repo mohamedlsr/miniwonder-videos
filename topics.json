@@ -250,6 +250,16 @@
         "format": "experience",
         "playlist": "sciences",
         "duration_s": 506
+      },
+      {
+        "date": "2026-12-11",
+        "slug": "animaux-records",
+        "title": "Les records des animaux pour enfants 🏆 Grand QUIZ : le plus grand, le plus rapide | MiniWonder",
+        "youtube_id": "q1pSLR4lrlY",
+        "script": "generator/ep26_animaux_records.py",
+        "format": "grand-quiz",
+        "playlist": "animaux",
+        "duration_s": 506
       }
     ],
     "shorts": [
@@ -376,12 +386,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "animaux-records",
-        "title": "Les records des animaux : le plus grand, le plus rapide, le plus fort",
-        "playlist": "animaux",
-        "format": "grand-quiz"
-      },
       {
         "slug": "recyclage",
         "title": "Le recyclage : trier pour la planète",
@@ -715,6 +719,12 @@
     "faux-bourdon": "Balthazar le faux-bourdon, énormes yeux, ne pique pas (voix (1.08, 0.94), ep24_abeilles.faux_bourdon)",
     "bourdon": "Pelote le bourdon, rond et poilu, bout blanc (voix (1.1, 0.9), ep24_abeilles.bourdon)",
     "pomme": "Croquine la pomme, rouge avec une feuille (voix (0.98, 1.22), ep24_abeilles.pomme)",
-    "glacon": "Givrette le glaçon, cube de glace bleu clair, petits bras, givre sur le dessus (voix (0.94, 1.3), ep25_glace_vapeur.givrette)"
+    "glacon": "Givrette le glaçon, cube de glace bleu clair, petits bras, givre sur le dessus (voix (0.94, 1.3), ep25_glace_vapeur.givrette)",
+    "guepard": "Rapido le guépard, doré à pois noirs, fines « larmes » noires sous les yeux (voix (0.98, 1.1), ep26_animaux_records.guepard)",
+    "faucon-pelerin": "Flèche le faucon pèlerin, dos gris ardoise, casque sombre, pattes jaunes (voix (1.02, 1.0), ep26_animaux_records.faucon)",
+    "autruche": "Dodie l'autruche, corps noir, plumes blanches, long cou rose, cils (voix (1.04, 1.14), ep26_animaux_records.autruche ; oeuf_autruche)",
+    "paresseux": "Mollo le paresseux, suspendu à sa branche, algues vertes dans la fourrure, parle lentement (voix lent, ep26_animaux_records.paresseux)",
+    "tortue-geante": "Mamie Galette la tortue géante d'Aldabra, carapace en dôme, petites lunettes rondes (voix (1.28, 0.88), ep26_animaux_records.tortue_geante)",
+    "sterne-arctique": "Boussole la sterne arctique, blanche, calotte noire, bec et pattes rouges (voix (1.0, 1.16), ep26_animaux_records.sterne)"
   }
 }
