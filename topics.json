@@ -260,6 +260,16 @@
         "format": "grand-quiz",
         "playlist": "animaux",
         "duration_s": 506
+      },
+      {
+        "date": "2026-12-12",
+        "slug": "recyclage",
+        "title": "Le recyclage pour enfants ♻️ Le voyage d'une bouteille + QUIZ | MiniWonder",
+        "youtube_id": "09qvpFgKgI0",
+        "script": "generator/ep27_recyclage.py",
+        "format": "aventure",
+        "playlist": "nature",
+        "duration_s": 506
       }
     ],
     "shorts": [
@@ -386,12 +396,6 @@
   },
   "ideas": {
     "videos": [
-      {
-        "slug": "recyclage",
-        "title": "Le recyclage : trier pour la planète",
-        "playlist": "nature",
-        "format": "aventure"
-      },
       {
         "slug": "oiseaux",
         "title": "Les oiseaux et leurs nids",
@@ -665,7 +669,7 @@
     "iguane-marin": "Galapa l'iguane marin des Galápagos, gris foncé à taches vertes, sel blanc sur la tête, éternue (voix (1.03, 1.06))",
     "macaque": "Kiko le macaque du Japon, frimousse rouge, aime les bains chauds (voix (0.97, 1.2))",
     "maleo": "Malou le maléo, plumes noires, ventre rose, casque noir (voix (1.0, 1.14))",
-    "ecureuil": "Caramel l'écureuil roux, assis avec sa noisette (voix (0.97, 1.2), ep13_foret.ecureuil)",
+    "ecureuil": "Caramel l'écureuil roux, assis avec sa noisette (voix (0.97, 1.2), ep13_foret.ecureuil) ; revient dans ep27 (recyclage, papier)",
     "herisson": "Piquou le hérisson (voix aiguë)",
     "pic-epeiche": "Toc le pic épeiche, noir et blanc, tache rouge (voix (1.0, 1.14))",
     "cerf": "Cerfeuil le cerf, bois beiges (voix grave)",
@@ -725,6 +729,8 @@
     "autruche": "Dodie l'autruche, corps noir, plumes blanches, long cou rose, cils (voix (1.04, 1.14), ep26_animaux_records.autruche ; oeuf_autruche)",
     "paresseux": "Mollo le paresseux, suspendu à sa branche, algues vertes dans la fourrure, parle lentement (voix lent, ep26_animaux_records.paresseux)",
     "tortue-geante": "Mamie Galette la tortue géante d'Aldabra, carapace en dôme, petites lunettes rondes (voix (1.28, 0.88), ep26_animaux_records.tortue_geante)",
-    "sterne-arctique": "Boussole la sterne arctique, blanche, calotte noire, bec et pattes rouges (voix (1.0, 1.16), ep26_animaux_records.sterne)"
+    "sterne-arctique": "Boussole la sterne arctique, blanche, calotte noire, bec et pattes rouges (voix (1.0, 1.16), ep26_animaux_records.sterne)",
+    "bouteille": "Pétille la bouteille en plastique, transparente bleutée, bouchon bleu, bande verte, compagne de voyage du recyclage (voix (0.97, 1.26), ep27_recyclage.petille, paramètres squash et new)",
+    "bernard-l-ermite": "Coquillo le bernard-l'ermite, corps rouge, yeux sur tiges, coquille spirale crème et orange, champion du « réutiliser » (voix (1.04, 1.08), ep27_recyclage.coquillo)"
   }
 }
